@@ -1,0 +1,5 @@
+name: "stickman_video"
+title: "Stickman Video (/stickman)"
+description: "Create a stickman video drawn entirely with code in two modes: B1 minimal line art on paper, or B2 filled card characters in a richly textured coloured layered 3D world with bold 1-3-word captions and a never-still camera. Coded intake checklist, five approval gates with storyboard images, locked cast markers. Started by the /stickman command plus a video title."
+category: "Video"
+include_in_prompt: true

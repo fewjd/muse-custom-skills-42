@@ -1,0 +1,5 @@
+name: "roblox_video"
+title: "Roblox-Style 3D Video (/roblox)"
+description: "Create a Roblox-style 3D vertical video (Three.js) with first-person POV narration and voiced dialog, a locked blocky cast, dense Roblox Padat sets (blocky plastic, studs, three layered depth planes — rich realistic textures are a QC fail), coded intake checklist, five approval gates with storyboard images, theme-matched background music, and a ready-to-post package. Started by the /roblox command plus a video title; themes include horror, Mitos vs Sains education, and fun facts."
+category: "Video"
+include_in_prompt: true
