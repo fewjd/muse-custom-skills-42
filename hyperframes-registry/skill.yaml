@@ -1,0 +1,5 @@
+name: "hyperframes-registry"
+title: "HyperFrames 效果库"
+description: "Search the HyperFrames registry for effects, transitions, caption styles, charts and cards before hand-writing one."
+category: "Work and knowledge"
+include_in_prompt: true

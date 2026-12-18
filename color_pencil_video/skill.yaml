@@ -1,0 +1,5 @@
+name: "color_pencil_video"
+title: "Color Pencil Video (/color-pencil)"
+description: "Create a colored-pencil-on-paper video drawn with code: jittered multi-layer strokes, hatched fills with paper showing through, line-boil animation, dark-paper mode for night/horror, kinetic sticker captions with high-contrast active word, five approval gates. Started by the /color-pencil command plus a video title."
+category: "Video"
+include_in_prompt: true

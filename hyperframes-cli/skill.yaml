@@ -1,0 +1,5 @@
+name: "hyperframes-cli"
+title: "HyperFrames 命令行"
+description: "HyperFrames CLI commands: init, check, preview, render, doctor, timeline, snapshot. Use when working with a HyperFrames project or rendering one."
+category: "Work and knowledge"
+include_in_prompt: true

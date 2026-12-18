@@ -1,0 +1,5 @@
+name: "hidup_video"
+title: "Living World Video (/hidup)"
+description: "Companion overlay skill that makes any of the creator's videos feel alive: breathing/blinking characters with reaction delay, a world that keeps moving on its own (smoke, leaves, flicker, background life), a breathing/handheld-feel camera, layered living sound with foley, and prop-state continuity. Started by /hidup alone or combined with /roblox, /stickman, /onthel, /motion or a Flow clip job. It NEVER replaces or modifies the other skills — it adds a HIDUP column/check to their scene table and QC."
+category: "Work and knowledge"
+include_in_prompt: true

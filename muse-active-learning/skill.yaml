@@ -1,0 +1,5 @@
+name: "muse-active-learning"
+title: "主动学习"
+description: "When a task is stuck, results mismatch, or about to lower standards / say impossible / ask user to pay or supply info: check memory first, search official docs/GitHub for a method, recommend with reasons and limits, use only after user confirmation, record only methods the user confirmed and liked. Free-only locally: confirm before installing/running new tools, no auto paid calls."
+category: "Work and knowledge"
+include_in_prompt: true

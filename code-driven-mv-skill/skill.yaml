@@ -1,0 +1,5 @@
+name: "code-driven-mv-skill"
+title: "代码驱动 MV（一键出片）"
+description: "One-stop code-driven music MV pipeline: give it a song (mp3/wav, optional .lrc), it analyzes audio (BPM/beats/energy), aligns lyrics word-by-word, storyboards with hard lint gates, renders deterministic code-drawn frames via mvkit.js engine (2.5D parallax, beat transitions, bloom/CA/grain post, kinetic lyrics), parallel headless render + machine QA. Use when the user wants a full MV made from a song in one go (一键出MV), or beat/lyric-synced animated MV. Local only, no accounts, no posting."
+category: "Work and knowledge"
+include_in_prompt: true

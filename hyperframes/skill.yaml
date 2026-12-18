@@ -1,0 +1,5 @@
+name: "hyperframes"
+title: "HyperFrames 视频"
+description: "Make, edit, animate or render any video with HyperFrames: write HTML with seekable timelines and render deterministic MP4. Use when the user asks for HyperFrames or a video built as HTML. Core rendering is local and free; HeyGen media features need an account and credits."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "did-talks-lipsync"
+title: "D-ID Free Lip Sync"
+description: "Turn a portrait photo plus an audio file into a talking-head video with matching lip movements using the D-ID Talks API free trial (20 credits, about 5 minutes of video). Use when the user asks for free lip sync (免费对口型), a photo that speaks, or a talking-head video."
+category: "Work and knowledge"
+include_in_prompt: true

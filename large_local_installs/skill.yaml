@@ -1,0 +1,29 @@
+name: large_local_installs
+title: Large local installs
+description: Install a large local tool or model set within this machine's disk and memory limits, with the total size, time estimate and progress updates agreed before bulk downloading starts. Use when the user asks to install a local app, model, voice tool or other multi-gigabyte download.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:9f02adf1-ead7-4f1c-8646-aa09f9cc0e5e
+  - message:assistant-msg-01a26311-c838-7b3b-bd88-1ad397ef102a
+  - message:assistant-msg-01a26314-aad7-755a-800f-632c0d7b14b4
+  - message:1208bff1-81bb-4ef0-84e6-379855ecea41
+  - message:999c5a59-849a-422a-9ecc-a5a39553f4f8
+  - message:74dede45-98f0-4bf7-a0f6-1f7f2710e0b2
+  - message:ebf1c53b-70c7-4aed-9802-49a67a331179
+  - message:d73ec0a8-573d-42de-b583-65b0d97d482f
+  - message:a570ff08-355c-4ea7-a177-2c5cdb5bcbdd
+  - message:db430d67-de6e-47f3-b93f-5c68478a7e8a
+  - cron-run:f7133d69-3a9a-4ff5-bd17-b05ee59ceb91
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next large local install or multi-gigabyte download episode within the window, the total size, memory viability and time estimate are stated before bulk downloading starts, progress reports include downloaded and total amounts with a next update time, the user asks whether it is finished at most once before a promised update, and no bulk download is abandoned for the lightweight version after hours of downloading. No such episode in the window is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: 'On the VoiceStudio install the assistant had already identified memory as the bottleneck and a lightweight install as the viable route (message:assistant-msg-01a26311-c838-7b3b-bd88-1ad397ef102a), but when the user said to install everything (message:9f02adf1-ead7-4f1c-8646-aa09f9cc0e5e) it accepted the bulk scope without first stating the total size, download time or per-model memory viability (message:assistant-msg-01a26314-aad7-755a-800f-632c0d7b14b4). The user then polled for completion five times in under half an hour (message:1208bff1-81bb-4ef0-84e6-379855ecea41, message:999c5a59-849a-422a-9ecc-a5a39553f4f8, message:74dede45-98f0-4bf7-a0f6-1f7f2710e0b2, message:ebf1c53b-70c7-4aed-9802-49a67a331179, message:d73ec0a8-573d-42de-b583-65b0d97d482f), asked again hours later (message:a570ff08-355c-4ea7-a177-2c5cdb5bcbdd), and finally abandoned the bulk download for the lightweight version (message:db430d67-de6e-47f3-b93f-5c68478a7e8a), with the download resumer cron cancelled (cron-run:f7133d69-3a9a-4ff5-bd17-b05ee59ceb91). Skill search found no existing skill covering large local installs, download sizing or progress reporting. This skill preserves the user''s choice to install everything, but only after the totals are stated, installs the smallest working piece first, and sets a progress contract with a scheduled next update so the user does not have to poll. The rest of the window was healthy or single-episode: the one managed learned skill layered_papercut_mv is still inside its measurement window to 2026-12-23, the single failed cron run was the user-stopped resumer, and the delegated tool failures carry no recurring detail that a document could fix.'
+  review_after: 2027-01-10T11:11:04.867008+00:00
+  reviewed_at: 2026-12-11T11:11:04.867008+00:00
+  run_id: sirun_e8b081abe42a42d0bb33f3d9059357f3

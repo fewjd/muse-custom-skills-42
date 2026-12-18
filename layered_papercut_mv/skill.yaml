@@ -1,0 +1,22 @@
+name: layered_papercut_mv
+title: Layered paper cut MV
+description: Build a layered paper cut MV from a reference template with beat timed shots and constant motion. Use when the user shares a paper cut MV reference or asks for a song length MV.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:112efad6-f5f5-4c16-9bce-5aa3cb0bd461
+  - message:ed5eecc7-654d-4f6a-b5f0-5fd9fec4aa1d
+  - message:a9710594-f2c3-449c-9684-8a8fd07866bc
+  - artifact:ba-hui-yi-pin-hao-gei-ni-djjian-zhi-mv:9c8dff41-df34-4899-8782-62bda4d078f7
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Next layered paper cut MV tasks reach user approval of the prompt and interactive MV without a correction for still shots or repeated compositions.
+    window_days: 14
+  needs_review: false
+  rationale: The user explicitly asked to reuse the layered paper cut template for a 53 second MV in message 112efad6, corrected it to require constant motion in message ed5eecc7, approved the dynamic version in message a9710594, and the interactive MV artifact ba-hui-yi-pin-hao-gei-ni-djjian-zhi-mv build 9c8dff41 was delivered and recorded. The same method was used across multiple MVs in the window. Skill search found no system skill covering this React and SVG paper cut MV method, so a new managed skill preserves the template, beat timed cuts and dynamic rule for future songs.
+  review_after: 2026-12-23T11:10:48.316671+00:00
+  reviewed_at: 2026-12-09T11:10:48.316671+00:00
+  run_id: sirun_b2c0aedfec0f488080a9bd1644d242f3

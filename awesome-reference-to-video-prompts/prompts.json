@@ -1,0 +1,2316 @@
+[
+  {
+    "slug": "best-friends-road-trip",
+    "name": "Road Trip",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your friend",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A vintage convertible drives along a sunny coastal road; [1] at the wheel and [2] in the passenger seat laugh, hair blowing in the wind. Wide tracking shot.",
+      "Close two-shot inside the car: [2] sings along loudly while [1] laughs and shakes their head. Wind noise, warm light.",
+      "The car parked at a cliff-top viewpoint at sunset, [1] and [2] sitting on the bonnet seen from behind, looking at the sea."
+    ],
+    "prompt": "Shot 1: A vintage convertible drives along a sunny coastal road; [1] at the wheel and [2] in the passenger seat laugh, hair blowing in the wind. Wide tracking shot.\nShot 2: Close two-shot inside the car: [2] sings along loudly while [1] laughs and shakes their head. Wind noise, warm light.\nShot 3: The car parked at a cliff-top viewpoint at sunset, [1] and [2] sitting on the bonnet seen from behind, looking at the sea.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "You sit side by side in the front seats and end on the bonnet seen from behind, so for each friend add a sharp face-on photo, one at a three-quarter angle and one that shows hair and build clearly.",
+    "still": "a cream vintage convertible on a coast road by the sea",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Mia and Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/best-friends-road-trip",
+    "poster": "media/best-friends-road-trip/poster.jpg",
+    "refs": [
+      "media/best-friends-road-trip/ref-1.jpg",
+      "media/best-friends-road-trip/ref-2.jpg",
+      "media/best-friends-road-trip/ref-3.jpg",
+      "media/best-friends-road-trip/ref-4.jpg",
+      "media/best-friends-road-trip/ref-5.jpg",
+      "media/best-friends-road-trip/ref-6.jpg",
+      "media/best-friends-road-trip/ref-7.jpg",
+      "media/best-friends-road-trip/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "birthday-greeting",
+    "name": "Birthday Greeting",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Medium close-up of [1] in a cosy living room holding a small cake with lit candles toward the camera, then smiling and saying warmly: \"Happy birthday! I hope this year is your best one yet.\" Warm evening light, fairy lights behind."
+    ],
+    "prompt": "Medium close-up of [1] in a cosy living room holding a small cake with lit candles toward the camera, then smiling and saying warmly: \"Happy birthday! I hope this year is your best one yet.\" Warm evening light, fairy lights behind.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "This is one medium close-up of you talking over a candlelit cake, so a sharp face-on photo framed at chest height works best; warm indoor light in it helps your skin tone match the candle glow.",
+    "still": "a man holding a birthday cake with lit candles under string lights",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/birthday-greeting",
+    "poster": "media/birthday-greeting/poster.jpg",
+    "refs": [
+      "media/birthday-greeting/ref-1.jpg",
+      "media/birthday-greeting/ref-2.jpg",
+      "media/birthday-greeting/ref-3.jpg",
+      "media/birthday-greeting/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "car-cinematic-drive",
+    "name": "Cinematic Drive",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your car",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Low tracking shot alongside [1] as it drives along a winding coastal road at golden hour, the sea and cliffs behind, sunlight flaring off the paint.",
+      "[1] passes slowly close to the camera on the same road, the warm light running along its body from front to back, then drives on toward the sunset."
+    ],
+    "prompt": "Shot 1: Low tracking shot alongside [1] as it drives along a winding coastal road at golden hour, the sea and cliffs behind, sunlight flaring off the paint.\nShot 2: [1] passes slowly close to the camera on the same road, the warm light running along its body from front to back, then drives on toward the sunset.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "The camera tracks your car side-on and then lets it pass close by, so a full side profile with every wheel in frame matters most; add a front three-quarter view so the grille, lights and paint colour stay right.",
+    "still": "a dark green electric car on a cliffside coast road at sunset",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of VELA (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/car-cinematic-drive",
+    "poster": "media/car-cinematic-drive/poster.jpg",
+    "refs": [
+      "media/car-cinematic-drive/ref-1.jpg",
+      "media/car-cinematic-drive/ref-2.jpg",
+      "media/car-cinematic-drive/ref-3.jpg",
+      "media/car-cinematic-drive/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "chef-cooking-show",
+    "name": "Cooking Show",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A warm home kitchen with copper pans and herbs on the counter: [1] in a navy apron smiles at the camera and says: \"Welcome back to Sunday Kitchen. Today: the easiest pasta you’ll ever make.\"",
+      "Close-up of a pan on the stove as [1] tosses garlic and tomatoes in olive oil and a burst of flame rises. Sizzling sound.",
+      "[1] sets down a plate of spaghetti with fresh basil in front of the camera and gives a satisfied nod."
+    ],
+    "prompt": "Shot 1: A warm home kitchen with copper pans and herbs on the counter: [1] in a navy apron smiles at the camera and says: \"Welcome back to Sunday Kitchen. Today: the easiest pasta you’ll ever make.\"\nShot 2: Close-up of a pan on the stove as [1] tosses garlic and tomatoes in olive oil and a burst of flame rises. Sizzling sound.\nShot 3: [1] sets down a plate of spaghetti with fresh basil in front of the camera and gives a satisfied nod.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "You talk straight to the camera at the counter and nod over the finished plate, so a sharp face-on photo with a natural smile matters most; one with your hair tied back, as you would cook, keeps you consistent at the stove.",
+    "still": "a smiling chef in an apron in a kitchen hung with copper pans",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/chef-cooking-show",
+    "poster": "media/chef-cooking-show/poster.jpg",
+    "refs": [
+      "media/chef-cooking-show/ref-1.jpg",
+      "media/chef-cooking-show/ref-2.jpg",
+      "media/chef-cooking-show/ref-3.jpg",
+      "media/chef-cooking-show/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "christmas-market-couple",
+    "name": "Christmas Market",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your partner",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Dusk at a snowy Christmas market with wooden stalls and strings of warm lights: [1] and [2] walk arm in arm toward the camera, each holding a steaming cup of mulled wine, laughing. Light snow falling.",
+      "Close two-shot: [2] brushes a snowflake from [1]’s hair and they share a quiet smile, market lights glowing softly behind them."
+    ],
+    "prompt": "Shot 1: Dusk at a snowy Christmas market with wooden stalls and strings of warm lights: [1] and [2] walk arm in arm toward the camera, each holding a steaming cup of mulled wine, laughing. Light snow falling.\nShot 2: Close two-shot: [2] brushes a snowflake from [1]’s hair and they share a quiet smile, market lights glowing softly behind them.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "You walk arm in arm toward the camera and then share a close moment face to face, so each of you needs a sharp front photo and a side profile; show your hair as you wear it, because a snowflake is brushed from it.",
+    "still": "a couple with warm drinks at a Christmas market under string lights",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Mia and Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/christmas-market-couple",
+    "poster": "media/christmas-market-couple/poster.jpg",
+    "refs": [
+      "media/christmas-market-couple/ref-1.jpg",
+      "media/christmas-market-couple/ref-2.jpg",
+      "media/christmas-market-couple/ref-3.jpg",
+      "media/christmas-market-couple/ref-4.jpg",
+      "media/christmas-market-couple/ref-5.jpg",
+      "media/christmas-market-couple/ref-6.jpg",
+      "media/christmas-market-couple/ref-7.jpg",
+      "media/christmas-market-couple/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "christmas-sweater-greeting",
+    "name": "Christmas Greeting",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A cosy living room at night: a lit Christmas tree with warm fairy lights and a crackling fireplace with stockings; [1] in a red knitted Christmas sweater sits on the rug holding a mug of cocoa, the camera drifting slowly closer.",
+      "[1] looks up at the camera with a warm smile and says: \"Merry Christmas, I miss you all. See you soon!\" Fire crackling softly."
+    ],
+    "prompt": "Shot 1: A cosy living room at night: a lit Christmas tree with warm fairy lights and a crackling fireplace with stockings; [1] in a red knitted Christmas sweater sits on the rug holding a mug of cocoa, the camera drifting slowly closer.\nShot 2: [1] looks up at the camera with a warm smile and says: \"Merry Christmas, I miss you all. See you soon!\" Fire crackling softly.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "You sit on the rug and look up at the camera to speak your wish, so a front photo taken from slightly above, your face in soft warm light, matches the shot best; a seated photo helps the sweater sit naturally.",
+    "still": "a woman in a red sweater with a mug by a Christmas tree and a fireplace",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/christmas-sweater-greeting",
+    "poster": "media/christmas-sweater-greeting/poster.jpg",
+    "refs": [
+      "media/christmas-sweater-greeting/ref-1.jpg",
+      "media/christmas-sweater-greeting/ref-2.jpg",
+      "media/christmas-sweater-greeting/ref-3.jpg",
+      "media/christmas-sweater-greeting/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "clay-figure-stopmotion",
+    "name": "Claymation",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your clay character",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "Stop-motion claymation style, slightly stepped movement: [1] walks across a small handmade set of a paper-and-felt village street with tiny houses and a cotton-wool cloud, its clay texture and fingerprints visible. Warm tabletop light.",
+      "[1] stops, turns to the camera and waves with one clay hand, then gives a little hop. Stop-motion feel, shallow depth of field."
+    ],
+    "prompt": "Shot 1: Stop-motion claymation style, slightly stepped movement: [1] walks across a small handmade set of a paper-and-felt village street with tiny houses and a cotton-wool cloud, its clay texture and fingerprints visible. Warm tabletop light.\nShot 2: [1] stops, turns to the camera and waves with one clay hand, then gives a little hop. Stop-motion feel, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "Your character walks across the set side-on and then turns to wave, so show its profile and front, photographed close enough that the clay texture and fingerprints read; a back view keeps the walk consistent.",
+    "still": "a clay figure in a yellow beanie among little clay houses",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Momo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/clay-figure-stopmotion",
+    "poster": "media/clay-figure-stopmotion/poster.jpg",
+    "refs": [
+      "media/clay-figure-stopmotion/ref-1.jpg",
+      "media/clay-figure-stopmotion/ref-2.jpg",
+      "media/clay-figure-stopmotion/ref-3.jpg",
+      "media/clay-figure-stopmotion/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "couple-beach-sunset",
+    "name": "Beach Sunset",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your partner",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Wide shot at golden hour: [1] and [2] walk barefoot along the waterline of a quiet beach toward the camera, talking, gentle waves washing over their feet.",
+      "Medium shot of [1] and [2] laughing together, warm low sun behind them, hair moving in the sea breeze.",
+      "[1] and [2] stand side by side seen from behind, looking out at the sun setting into the sea. Slow push-in, warm orange sky."
+    ],
+    "prompt": "Shot 1: Wide shot at golden hour: [1] and [2] walk barefoot along the waterline of a quiet beach toward the camera, talking, gentle waves washing over their feet.\nShot 2: Medium shot of [1] and [2] laughing together, warm low sun behind them, hair moving in the sea breeze.\nShot 3: [1] and [2] stand side by side seen from behind, looking out at the sun setting into the sea. Slow push-in, warm orange sky.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "The first shot walks you toward the camera and the last shows you both from behind against the sunset, so for each partner add a clear face-on photo and one from behind with hair and shoulders; full-length photos keep your heights right.",
+    "still": "a couple walking in the shallows on a beach at sunset",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Mia and Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/couple-beach-sunset",
+    "poster": "media/couple-beach-sunset/poster.jpg",
+    "refs": [
+      "media/couple-beach-sunset/ref-1.jpg",
+      "media/couple-beach-sunset/ref-2.jpg",
+      "media/couple-beach-sunset/ref-3.jpg",
+      "media/couple-beach-sunset/ref-4.jpg",
+      "media/couple-beach-sunset/ref-5.jpg",
+      "media/couple-beach-sunset/ref-6.jpg",
+      "media/couple-beach-sunset/ref-7.jpg",
+      "media/couple-beach-sunset/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "crochet-showcase",
+    "name": "Crochet Showcase",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your piece",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "[1] sits on a warm oak table beside two balls of soft yarn and a wooden crochet hook, afternoon window light, the camera gliding slowly around it.",
+      "Macro close-up moving across [1]’s stitches and face, every loop of yarn visible, shallow depth of field."
+    ],
+    "prompt": "Shot 1: [1] sits on a warm oak table beside two balls of soft yarn and a wooden crochet hook, afternoon window light, the camera gliding slowly around it.\nShot 2: Macro close-up moving across [1]’s stitches and face, every loop of yarn visible, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": false,
+    "photoTip": "The second shot is a macro pass over the stitches and face, so take a close photo where single loops of yarn are sharp, plus front and side views so the shape holds as the camera glides around the piece.",
+    "still": "a pink crochet bunny beside balls of yarn on a wooden table",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Bun (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/crochet-showcase",
+    "poster": "media/crochet-showcase/poster.jpg",
+    "refs": [
+      "media/crochet-showcase/ref-1.jpg",
+      "media/crochet-showcase/ref-2.jpg",
+      "media/crochet-showcase/ref-3.jpg",
+      "media/crochet-showcase/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "diorama-miniature",
+    "name": "Miniature Diorama",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your figure",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "Tilt-shift miniature diorama of a tiny town square with model trees, street lamps and little houses; [1] stands in the middle as a model train passes slowly behind it, the camera gliding past at its eye level, the edges softly blurred. Bright daylight."
+    ],
+    "prompt": "Tilt-shift miniature diorama of a tiny town square with model trees, street lamps and little houses; [1] stands in the middle as a model train passes slowly behind it, the camera gliding past at its eye level, the edges softly blurred. Bright daylight.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "The camera glides past your figure at its own eye level, so photograph it straight on from that low height rather than from above; a side view helps it keep its shape as the train passes behind.",
+    "still": "a fox figurine in a space suit in a miniature town with trees and a railway",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Pip (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/diorama-miniature",
+    "poster": "media/diorama-miniature/poster.jpg",
+    "refs": [
+      "media/diorama-miniature/ref-1.jpg",
+      "media/diorama-miniature/ref-2.jpg",
+      "media/diorama-miniature/ref-3.jpg",
+      "media/diorama-miniature/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "dog-rap-video",
+    "name": "Dog Rap",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your dog",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "Inside a small recording studio booth with dark acoustic foam walls and warm orange light, a vocal microphone on a stand between them. [1], in headphones and a hoodie, stands next to [2] the dog, who sits on a tall stool wearing a tiny gold chain and bobs its head to a hard hip-hop beat. [1] raps to the camera: \"Me and my dog, yeah we run this block.\" Then [2] the dog leans into the microphone and raps back in a gruff cartoon voice, its mouth moving with the words: \"Treats on the table and we never stop.\" [1] laughs. Static vertical medium shot."
+    ],
+    "prompt": "Inside a small recording studio booth with dark acoustic foam walls and warm orange light, a vocal microphone on a stand between them. [1], in headphones and a hoodie, stands next to [2] the dog, who sits on a tall stool wearing a tiny gold chain and bobs its head to a hard hip-hop beat. [1] raps to the camera: \"Me and my dog, yeah we run this block.\" Then [2] the dog leans into the microphone and raps back in a gruff cartoon voice, its mouth moving with the words: \"Treats on the table and we never stop.\" [1] laughs. Static vertical medium shot.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Your dog raps into the microphone with its mouth moving, so a sharp face-on photo of its head, muzzle and markings in clear light matters most; for you, a front photo at standing height suits the booth.",
+    "still": "a man in headphones and a corgi in a gold chain at a studio microphone",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Leo and Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/dog-rap-video",
+    "poster": "media/dog-rap-video/poster.jpg",
+    "refs": [
+      "media/dog-rap-video/ref-1.jpg",
+      "media/dog-rap-video/ref-2.jpg",
+      "media/dog-rap-video/ref-3.jpg",
+      "media/dog-rap-video/ref-4.jpg",
+      "media/dog-rap-video/ref-5.jpg",
+      "media/dog-rap-video/ref-6.jpg",
+      "media/dog-rap-video/ref-7.jpg",
+      "media/dog-rap-video/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "fashion-lookbook-walk",
+    "name": "Fashion Lookbook",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Wide shot: [1] in a camel trench coat over a white tee and wide-leg jeans walks confidently toward the camera down a quiet Paris side street in soft morning light.",
+      "Low side angle tracking [1] mid-stride, the coat moving with each step, shopfronts sliding past.",
+      "Close-up as [1] turns over the shoulder toward the camera with a slight smile, hair catching the light."
+    ],
+    "prompt": "Shot 1: Wide shot: [1] in a camel trench coat over a white tee and wide-leg jeans walks confidently toward the camera down a quiet Paris side street in soft morning light.\nShot 2: Low side angle tracking [1] mid-stride, the coat moving with each step, shopfronts sliding past.\nShot 3: Close-up as [1] turns over the shoulder toward the camera with a slight smile, hair catching the light.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The three shots show you walking head-on, from a low side angle and turning over your shoulder, so add a full-length front photo, a side view and one glancing back, with the face-on one sharp and well lit.",
+    "still": "a woman in a camel coat walking down a cobbled Paris street",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/fashion-lookbook-walk",
+    "poster": "media/fashion-lookbook-walk/poster.jpg",
+    "refs": [
+      "media/fashion-lookbook-walk/ref-1.jpg",
+      "media/fashion-lookbook-walk/ref-2.jpg",
+      "media/fashion-lookbook-walk/ref-3.jpg",
+      "media/fashion-lookbook-walk/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "figure-turntable-showcase",
+    "name": "Figure 360",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your figure",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "[1] on a small round turntable in a dark display cabinet with a soft spotlight, rotating slowly through a full turn. Clean reflections on the glass shelf.",
+      "Macro close-up of [1]’s face and painted details, the light gliding across them, shallow depth of field."
+    ],
+    "prompt": "Shot 1: [1] on a small round turntable in a dark display cabinet with a soft spotlight, rotating slowly through a full turn. Clean reflections on the glass shelf.\nShot 2: Macro close-up of [1]’s face and painted details, the light gliding across them, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": false,
+    "photoTip": "The figure turns through a full circle before the camera moves in on its face, so cover the back and both sides as well as the front, and add a close photo of the face paint where small details are sharp.",
+    "still": "a fox figurine in a space suit on a glass turntable under a spotlight",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Pip (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/figure-turntable-showcase",
+    "poster": "media/figure-turntable-showcase/poster.jpg",
+    "refs": [
+      "media/figure-turntable-showcase/ref-1.jpg",
+      "media/figure-turntable-showcase/ref-2.jpg",
+      "media/figure-turntable-showcase/ref-3.jpg",
+      "media/figure-turntable-showcase/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "fitness-coach-demo",
+    "name": "Fitness Coach",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A bright modern gym with large windows: [1] in black training clothes does a slow bodyweight squat seen from the side, back straight, arms forward. Gym ambience.",
+      "[1] stands up, looks into the camera and says with an encouraging smile: \"Push the floor away, and keep your chest up.\""
+    ],
+    "prompt": "Shot 1: A bright modern gym with large windows: [1] in black training clothes does a slow bodyweight squat seen from the side, back straight, arms forward. Gym ambience.\nShot 2: [1] stands up, looks into the camera and says with an encouraging smile: \"Push the floor away, and keep your chest up.\"",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The squat is filmed from the side before you speak face-on, so add a full-body side view in training clothes as well as a sharp front photo of your face; a photo that shows your build helps the movement look like you.",
+    "still": "a man doing a squat in a gym",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/fitness-coach-demo",
+    "poster": "media/fitness-coach-demo/poster.jpg",
+    "refs": [
+      "media/fitness-coach-demo/ref-1.jpg",
+      "media/fitness-coach-demo/ref-2.jpg",
+      "media/fitness-coach-demo/ref-3.jpg",
+      "media/fitness-coach-demo/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "food-pour-steam",
+    "name": "Food Commercial",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Slow-motion macro: the hot drink or dish made with [1], glossy and steaming, pours into a white ceramic cup or bowl, steam curling up through warm side light against a dark background.",
+      "[1] stands next to the steaming cup or bowl on a wooden counter, a few of its ingredients scattered around, the camera pushing in until the label fills the frame."
+    ],
+    "prompt": "Shot 1: Slow-motion macro: the hot drink or dish made with [1], glossy and steaming, pours into a white ceramic cup or bowl, steam curling up through warm side light against a dark background.\nShot 2: [1] stands next to the steaming cup or bowl on a wooden counter, a few of its ingredients scattered around, the camera pushing in until the label fills the frame.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The camera ends by pushing in until your label fills the frame, so a straight-on front photo with every word of the label sharp matters most; add a side view so the pack keeps its shape beside the steaming cup.",
+    "still": "coffee pouring into a steaming white cup on a wooden table",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of EMBER (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/food-pour-steam",
+    "poster": "media/food-pour-steam/poster.jpg",
+    "refs": [
+      "media/food-pour-steam/ref-1.jpg",
+      "media/food-pour-steam/ref-2.jpg",
+      "media/food-pour-steam/ref-3.jpg",
+      "media/food-pour-steam/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "halloween-bedsheet-ghost",
+    "name": "Bedsheet Ghost",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A figure under a plain white bedsheet with eye holes and black sunglasses stands on a leaf-covered path in an autumn park at golden hour, slowly turning toward the camera. Handheld, warm light, falling leaves.",
+      "The figure pulls the sheet off: it is [1], smiling, the sheet over one arm, leaves swirling. Medium shot, soft golden backlight."
+    ],
+    "prompt": "Shot 1: A figure under a plain white bedsheet with eye holes and black sunglasses stands on a leaf-covered path in an autumn park at golden hour, slowly turning toward the camera. Handheld, warm light, falling leaves.\nShot 2: The figure pulls the sheet off: it is [1], smiling, the sheet over one arm, leaves swirling. Medium shot, soft golden backlight.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 6,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "You appear only once the sheet comes off, smiling in golden backlight, so a sharp face-on photo with your hair as you usually wear it matters most; a full-length photo keeps your height right under the sheet.",
+    "still": "a white bedsheet ghost in sunglasses on a path of autumn leaves",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/halloween-bedsheet-ghost",
+    "poster": "media/halloween-bedsheet-ghost/poster.jpg",
+    "refs": [
+      "media/halloween-bedsheet-ghost/ref-1.jpg",
+      "media/halloween-bedsheet-ghost/ref-2.jpg",
+      "media/halloween-bedsheet-ghost/ref-3.jpg",
+      "media/halloween-bedsheet-ghost/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "halloween-costume-try-on",
+    "name": "Costume Try-On",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "[1] in everyday clothes spins once in front of a tall bedroom mirror and lands facing the camera as a vampire: bare head, a high-collared black cape with red lining, small plastic fangs, face fully visible. Warm fairy lights, phone-camera feel.",
+      "Hard cut: [1] spins again and the cape is gone; she lands in a round, puffy orange pumpkin costume with a green stem collar, bare head, laughing at the camera.",
+      "Hard cut: [1] spins a third time and the pumpkin costume is gone; she lands as a witch in a long black dress and a black pointed hat, giving the camera a playful wink."
+    ],
+    "prompt": "Shot 1: [1] in everyday clothes spins once in front of a tall bedroom mirror and lands facing the camera as a vampire: bare head, a high-collared black cape with red lining, small plastic fangs, face fully visible. Warm fairy lights, phone-camera feel.\nShot 2: Hard cut: [1] spins again and the cape is gone; she lands in a round, puffy orange pumpkin costume with a green stem collar, bare head, laughing at the camera.\nShot 3: Hard cut: [1] spins a third time and the pumpkin costume is gone; she lands as a witch in a long black dress and a black pointed hat, giving the camera a playful wink.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "Every costume leaves your head bare and you spin to face the camera three times, so add a sharp front photo with your whole face and hair visible, plus a full-length one so your build stays the same in each outfit.",
+    "still": "a woman in a pumpkin costume at a mirror framed with string lights",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/halloween-costume-try-on",
+    "poster": "media/halloween-costume-try-on/poster.jpg",
+    "refs": [
+      "media/halloween-costume-try-on/ref-1.jpg",
+      "media/halloween-costume-try-on/ref-2.jpg",
+      "media/halloween-costume-try-on/ref-3.jpg",
+      "media/halloween-costume-try-on/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "halloween-pumpkin-head",
+    "name": "Pumpkin Head",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "In a dark studio with a deep orange backdrop, a person in a black turtleneck holds a glowing carved jack-o'-lantern in front of their face, candle flicker inside. Slow push-in, moody low-key light.",
+      "[1] lowers the pumpkin to chest height and looks straight into the camera with a slight smile, the candle glow lighting the face from below. Close-up, cinematic."
+    ],
+    "prompt": "Shot 1: In a dark studio with a deep orange backdrop, a person in a black turtleneck holds a glowing carved jack-o'-lantern in front of their face, candle flicker inside. Slow push-in, moody low-key light.\nShot 2: [1] lowers the pumpkin to chest height and looks straight into the camera with a slight smile, the candle glow lighting the face from below. Close-up, cinematic.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 6,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "Your face shows only at the end, in a close-up lit from below by the candle glow, so a sharp straight-on photo of your face without a hat or sunglasses matters most; a calm look or slight smile suits the shot.",
+    "still": "a person holding a glowing jack-o’-lantern in front of their face",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/halloween-pumpkin-head",
+    "poster": "media/halloween-pumpkin-head/poster.jpg",
+    "refs": [
+      "media/halloween-pumpkin-head/ref-1.jpg",
+      "media/halloween-pumpkin-head/ref-2.jpg",
+      "media/halloween-pumpkin-head/ref-3.jpg",
+      "media/halloween-pumpkin-head/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "halloween-y2k-flash",
+    "name": "Y2K Flash",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "The look of a 2004 disposable-camera party photo: a night-time Halloween house party, bright direct on-camera flash light, slightly overexposed skin, a hard shadow on the wall behind, heavy film grain, string lights in the background. [1] wearing black cat ears stands by the doorway holding a red paper cup, turns to the camera, laughs and throws up a peace sign. No light flare on the face."
+    ],
+    "prompt": "The look of a 2004 disposable-camera party photo: a night-time Halloween house party, bright direct on-camera flash light, slightly overexposed skin, a hard shadow on the wall behind, heavy film grain, string lights in the background. [1] wearing black cat ears stands by the doorway holding a red paper cup, turns to the camera, laughs and throws up a peace sign. No light flare on the face.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The hard on-camera flash flattens the light, so a front-facing photo of your face taken in even light, without strong shadows, gives the most faithful result; you turn to the camera laughing, so a smiling one helps.",
+    "still": "a woman in cat ears holding a red cup at a house party",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/halloween-y2k-flash",
+    "poster": "media/halloween-y2k-flash/poster.jpg",
+    "refs": [
+      "media/halloween-y2k-flash/ref-1.jpg",
+      "media/halloween-y2k-flash/ref-2.jpg",
+      "media/halloween-y2k-flash/ref-3.jpg",
+      "media/halloween-y2k-flash/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "halloween-zombie-walk",
+    "name": "Zombie Walk",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Medium shot on a foggy street at night under one flickering streetlight: [1] dressed as a zombie for Halloween, face covered in heavy grey-green face paint, dark sunken shadows painted around the eyes, fake blood at the corner of the mouth, a ripped and stained flannel shirt, shuffles slowly toward the camera with stiff arms. Cold blue light, drifting fog.",
+      "Close-up of [1], still in the grey-green zombie face paint and fake blood, stopping under the lamp, tilting the head, then breaking into a grin at the camera. Low growl, distant wind."
+    ],
+    "prompt": "Shot 1: Medium shot on a foggy street at night under one flickering streetlight: [1] dressed as a zombie for Halloween, face covered in heavy grey-green face paint, dark sunken shadows painted around the eyes, fake blood at the corner of the mouth, a ripped and stained flannel shirt, shuffles slowly toward the camera with stiff arms. Cold blue light, drifting fog.\nShot 2: Close-up of [1], still in the grey-green zombie face paint and fake blood, stopping under the lamp, tilting the head, then breaking into a grin at the camera. Low growl, distant wind.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "Grey-green paint and dark shadows cover your face, so bone structure is what keeps you recognisable: use a sharp front photo and a side view in plain light, without make-up or glasses, as the shot ends on your grin.",
+    "still": "a zombie walking through fog under a street lamp at night",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/halloween-zombie-walk",
+    "poster": "media/halloween-zombie-walk/poster.jpg",
+    "refs": [
+      "media/halloween-zombie-walk/ref-1.jpg",
+      "media/halloween-zombie-walk/ref-2.jpg",
+      "media/halloween-zombie-walk/ref-3.jpg",
+      "media/halloween-zombie-walk/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "handbag-street-style",
+    "name": "Handbag Street",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your bag",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A woman in a cream trench coat walks down a sunlit city street carrying [1] on her arm; the camera tracks alongside at hip height so [1] stays centred and sharp, swinging gently with each step, her face out of frame. Golden-hour light, shallow depth of field, fashion-ad style."
+    ],
+    "prompt": "A woman in a cream trench coat walks down a sunlit city street carrying [1] on her arm; the camera tracks alongside at hip height so [1] stays centred and sharp, swinging gently with each step, her face out of frame. Golden-hour light, shallow depth of field, fashion-ad style.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The bag swings at hip height beside the camera for the whole shot, so both its front and side show; photograph the front with the hardware sharp, the side panel, and one with the strap or handle at full length.",
+    "still": "a tan leather handbag carried by a woman in a beige coat on a city street",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of MARA (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/handbag-street-style",
+    "poster": "media/handbag-street-style/poster.jpg",
+    "refs": [
+      "media/handbag-street-style/ref-1.jpg",
+      "media/handbag-street-style/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "iced-drink-frost",
+    "name": "Iced Drink",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your drink",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "[1] stands half-buried in a bed of crushed ice; white frost creeps up from its base across the surface, cold mist curls off it and beads of condensation run slowly down past the label. Cool blue backlight, dark background, slow push-in, crisp macro detail."
+    ],
+    "prompt": "[1] stands half-buried in a bed of crushed ice; white frost creeps up from its base across the surface, cold mist curls off it and beads of condensation run slowly down past the label. Cool blue backlight, dark background, slow push-in, crisp macro detail.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Condensation runs down past the label as the camera pushes in, so a straight-on photo with the label flat and readable matters most; if the can or bottle has a different back or cap, add that too so the frost wraps the right shape.",
+    "still": "a yellow can of sparkling citrus drink in crushed ice",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of SOL (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/iced-drink-frost",
+    "poster": "media/iced-drink-frost/poster.jpg",
+    "refs": [
+      "media/iced-drink-frost/ref-1.jpg",
+      "media/iced-drink-frost/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "jewelry-on-hand",
+    "name": "Jewelry on Hand",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your jewelry",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Close-up: a woman’s hand with a soft natural manicure, wearing [1], rests on cream silk and turns slowly toward the camera, [1] catching small sparkles in warm window light. Shallow depth of field, gentle slow push-in, elegant and natural."
+    ],
+    "prompt": "Close-up: a woman’s hand with a soft natural manicure, wearing [1], rests on cream silk and turns slowly toward the camera, [1] catching small sparkles in warm window light. Shallow depth of field, gentle slow push-in, elegant and natural.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": true,
+    "photoTip": "The piece is worn on a hand that turns toward the camera, so show it from the angle a wearer sees, plus a side view of the band or chain and the setting; a photo of it on a finger or wrist helps the size look right.",
+    "still": "a gold diamond ring on a hand resting on cream silk",
+    "caption": "Made with RefVid on Kling 4 from 4 reference photos of HALO (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/jewelry-on-hand",
+    "poster": "media/jewelry-on-hand/poster.jpg",
+    "refs": [
+      "media/jewelry-on-hand/ref-1.jpg",
+      "media/jewelry-on-hand/ref-2.jpg",
+      "media/jewelry-on-hand/ref-3.jpg",
+      "media/jewelry-on-hand/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "jewelry-sparkle",
+    "name": "Jewelry Sparkle",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your piece",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Macro shot: [1] rests on rich black velvet and turns slowly while a soft beam of light sweeps across it, the piece catching the light in sparkles and glints. Deep black background, shallow depth of field, luxurious."
+    ],
+    "prompt": "Macro shot: [1] rests on rich black velvet and turns slowly while a soft beam of light sweeps across it, the piece catching the light in sparkles and glints. Deep black background, shallow depth of field, luxurious.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": false,
+    "photoTip": "A beam of light sweeps across the piece as it turns on black velvet, so take close photos on a dark surface where each stone and facet is sharp, and a side view of the setting so its depth holds while it rotates.",
+    "still": "a gold diamond ring sparkling on black glitter",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of HALO (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/jewelry-sparkle",
+    "poster": "media/jewelry-sparkle/poster.jpg",
+    "refs": [
+      "media/jewelry-sparkle/ref-1.jpg",
+      "media/jewelry-sparkle/ref-2.jpg",
+      "media/jewelry-sparkle/ref-3.jpg",
+      "media/jewelry-sparkle/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "linkedin-intro",
+    "name": "Video Intro",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Medium shot of [1] sitting in a bright modern office with plants and a window behind, looking straight into the camera and saying with a calm smile: \"Hi, I’m Leo — I help small brands tell their story on video.\" Soft daylight."
+    ],
+    "prompt": "Medium shot of [1] sitting in a bright modern office with plants and a window behind, looking straight into the camera and saying with a calm smile: \"Hi, I’m Leo — I help small brands tell their story on video.\" Soft daylight.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "You speak straight into the lens from a desk, so a sharp, face-on photo at eye level with a relaxed smile matters most; add one that shows your shoulders and the kind of top you wear for work.",
+    "still": "a smiling man in a dark shirt seated in a bright office",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/linkedin-intro",
+    "poster": "media/linkedin-intro/poster.jpg",
+    "refs": [
+      "media/linkedin-intro/ref-1.jpg",
+      "media/linkedin-intro/ref-2.jpg",
+      "media/linkedin-intro/ref-3.jpg",
+      "media/linkedin-intro/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "lipstick-swatch",
+    "name": "Lipstick Swatch",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your lipstick",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Macro: the bullet of [1] glides across a smooth cream surface and leaves a single rich, glossy swatch of its colour, then the camera rises to [1] standing upright beside the swatch in soft daylight, the colour and the case in sharp focus. Clean beauty-ad style, shallow depth of field."
+    ],
+    "prompt": "Macro: the bullet of [1] glides across a smooth cream surface and leaves a single rich, glossy swatch of its colour, then the camera rises to [1] standing upright beside the swatch in soft daylight, the colour and the case in sharp focus. Clean beauty-ad style, shallow depth of field.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The macro opens on the bullet as it glides, so photograph the lipstick uncapped with the bullet’s tip and true shade in sharp focus; add one of the closed case standing upright, as it stands beside the swatch at the end.",
+    "still": "a dark red lipstick leaving a swatch on cream paper",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of VELOUR (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/lipstick-swatch",
+    "poster": "media/lipstick-swatch/poster.jpg",
+    "refs": [
+      "media/lipstick-swatch/ref-1.jpg",
+      "media/lipstick-swatch/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "mascot-wave-hello",
+    "name": "Mascot Hello",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your mascot",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "[1] stands on a bright clean desk in front of a soft pastel backdrop, looks at the camera, waves one arm and says in a cheerful little voice: \"Hi there, welcome in!\" Gentle push-in."
+    ],
+    "prompt": "[1] stands on a bright clean desk in front of a soft pastel backdrop, looks at the camera, waves one arm and says in a cheerful little voice: \"Hi there, welcome in!\" Gentle push-in.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": true,
+    "photoTip": "Your mascot waves one arm and looks into the camera, so shoot it standing upright from the front with both arms and its face fully visible; a back or side view helps its shape hold as it moves.",
+    "still": "a fox figurine in a space suit waving on a pale grey background",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Pip (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/mascot-wave-hello",
+    "poster": "media/mascot-wave-hello/poster.jpg",
+    "refs": [
+      "media/mascot-wave-hello/ref-1.jpg",
+      "media/mascot-wave-hello/ref-2.jpg",
+      "media/mascot-wave-hello/ref-3.jpg",
+      "media/mascot-wave-hello/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "mini-drama-scene",
+    "name": "Mini Drama",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "the first lead",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "the second lead",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Rainy evening in a quiet café: [1] and [2] sit across a small table, untouched coffee between them. Wide shot, moody window light.",
+      "Close-up of [1], eyes steady, saying quietly: \"You knew all along, didn’t you?\"",
+      "Close-up of [2], looking down, then up, and answering: \"I was going to tell you tonight.\""
+    ],
+    "prompt": "Shot 1: Rainy evening in a quiet café: [1] and [2] sit across a small table, untouched coffee between them. Wide shot, moody window light.\nShot 2: Close-up of [1], eyes steady, saying quietly: \"You knew all along, didn’t you?\"\nShot 3: Close-up of [2], looking down, then up, and answering: \"I was going to tell you tonight.\"",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Each lead gets a tight close-up for their line, so give both people sharp, face-on photos with a calm, serious expression rather than a big grin; a three-quarter view of each helps when they face each other across the table.",
+    "still": "a woman and a man talking at a café table by a rainy window",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Mia and Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/mini-drama-scene",
+    "poster": "media/mini-drama-scene/poster.jpg",
+    "refs": [
+      "media/mini-drama-scene/ref-1.jpg",
+      "media/mini-drama-scene/ref-2.jpg",
+      "media/mini-drama-scene/ref-3.jpg",
+      "media/mini-drama-scene/ref-4.jpg",
+      "media/mini-drama-scene/ref-5.jpg",
+      "media/mini-drama-scene/ref-6.jpg",
+      "media/mini-drama-scene/ref-7.jpg",
+      "media/mini-drama-scene/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "morning-routine",
+    "name": "Morning Routine",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Soft morning sun in a calm, minimal kitchen: [1] in a loose linen shirt pours hot water slowly over a pour-over coffee, steam rising, plants on the windowsill.",
+      "[1] sits by the window with the mug in both hands, takes a slow first sip and looks out, smiling softly. Warm light, shallow depth of field."
+    ],
+    "prompt": "Shot 1: Soft morning sun in a calm, minimal kitchen: [1] in a loose linen shirt pours hot water slowly over a pour-over coffee, steam rising, plants on the windowsill.\nShot 2: [1] sits by the window with the mug in both hands, takes a slow first sip and looks out, smiling softly. Warm light, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The second shot is a soft, close look out of the window with the mug at your lips, so a sharp side or three-quarter photo of your face matters as much as a front one; a photo of your hands helps the pour.",
+    "still": "hands pouring hot water from a kettle into a pour-over coffee maker",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/morning-routine",
+    "poster": "media/morning-routine/poster.jpg",
+    "refs": [
+      "media/morning-routine/ref-1.jpg",
+      "media/morning-routine/ref-2.jpg",
+      "media/morning-routine/ref-3.jpg",
+      "media/morning-routine/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "new-year-countdown",
+    "name": "New Year Countdown",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Medium shot facing the camera on a rooftop terrace at midnight on New Year’s Eve, the city skyline glittering behind: [1] in a sparkly outfit holds up a glass of champagne and counts down to the camera with a big smile: \"Three, two, one…\"",
+      "[1] turns toward the camera and cheers \"Happy New Year!\", glass raised, as golden fireworks burst over the skyline behind, confetti drifting through the air."
+    ],
+    "prompt": "Shot 1: Medium shot facing the camera on a rooftop terrace at midnight on New Year’s Eve, the city skyline glittering behind: [1] in a sparkly outfit holds up a glass of champagne and counts down to the camera with a big smile: \"Three, two, one…\"\nShot 2: [1] turns toward the camera and cheers \"Happy New Year!\", glass raised, as golden fireworks burst over the skyline behind, confetti drifting through the air.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "You count down facing the camera and then cheer with your mouth wide open, so a sharp front photo with a big, open smile matters most; one taken at arm’s length that shows your hair and upper body helps you stay yourself in the party outfit.",
+    "still": "a woman with a glass of champagne on a rooftop under fireworks",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/new-year-countdown",
+    "poster": "media/new-year-countdown/poster.jpg",
+    "refs": [
+      "media/new-year-countdown/ref-1.jpg",
+      "media/new-year-countdown/ref-2.jpg",
+      "media/new-year-countdown/ref-3.jpg",
+      "media/new-year-countdown/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "perfume-reveal",
+    "name": "Perfume Reveal",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your perfume",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "[1] stands on glossy black glass wrapped in slowly drifting soft mist; a single fine puff of perfume spray bursts from the top and catches a warm golden backlight, then the mist clears and a beam of light passes through the glass, ending on the label sharp and centred. Low-key, luxurious, slow push-in."
+    ],
+    "prompt": "[1] stands on glossy black glass wrapped in slowly drifting soft mist; a single fine puff of perfume spray bursts from the top and catches a warm golden backlight, then the mist clears and a beam of light passes through the glass, ending on the label sharp and centred. Low-key, luxurious, slow push-in.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The clip ends with light passing through the glass onto a centred label, so photograph the bottle straight on with the label square to the lens and no glare on it; add one against a light background so the cap and the liquid’s colour read clearly.",
+    "still": "a square perfume bottle on a reflective surface under a soft spotlight",
+    "caption": "Made with RefVid on Kling 4 from 3 reference photos of NOIR 07 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/perfume-reveal",
+    "poster": "media/perfume-reveal/poster.jpg",
+    "refs": [
+      "media/perfume-reveal/ref-1.jpg",
+      "media/perfume-reveal/ref-2.jpg",
+      "media/perfume-reveal/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "pet-and-owner-sunset",
+    "name": "Pet Sunset Walk",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      },
+      {
+        "slot": "[2]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Wide shot at golden hour: [2] walks barefoot along the waterline of a quiet beach with [1] keeping pace beside them, gentle waves washing in, warm low sun behind them.",
+      "[2] and [1] sit side by side on the sand seen from behind, looking out at the sun setting into the sea. Slow push-in, warm orange sky."
+    ],
+    "prompt": "Shot 1: Wide shot at golden hour: [2] walks barefoot along the waterline of a quiet beach with [1] keeping pace beside them, gentle waves washing in, warm low sun behind them.\nShot 2: [2] and [1] sit side by side on the sand seen from behind, looking out at the sun setting into the sea. Slow push-in, warm orange sky.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "Both shots show you and your pet side by side, the second from behind, so add full-body photos of each of you from the side and from the back, not only faces; your pet’s back and tail markings carry the sunset shot.",
+    "still": "a woman and a corgi walking on a beach at sunset",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Biscuit and Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-and-owner-sunset",
+    "poster": "media/pet-and-owner-sunset/poster.jpg",
+    "refs": [
+      "media/pet-and-owner-sunset/ref-1.jpg",
+      "media/pet-and-owner-sunset/ref-2.jpg",
+      "media/pet-and-owner-sunset/ref-3.jpg",
+      "media/pet-and-owner-sunset/ref-4.jpg",
+      "media/pet-and-owner-sunset/ref-5.jpg",
+      "media/pet-and-owner-sunset/ref-6.jpg",
+      "media/pet-and-owner-sunset/ref-7.jpg",
+      "media/pet-and-owner-sunset/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "pet-astronaut",
+    "name": "Pet Astronaut",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "Inside a bright space station, [1] in a small white astronaut suit with the helmet visor open floats weightless toward the camera, paws drifting, as the blue Earth glows through the large window behind. Slow, dreamy movement."
+    ],
+    "prompt": "Inside a bright space station, [1] in a small white astronaut suit with the helmet visor open floats weightless toward the camera, paws drifting, as the blue Earth glows through the large window behind. Slow, dreamy movement.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "Your pet’s face is framed by the open helmet visor as it floats toward you, so a sharp, face-on photo with eyes and muzzle clear matters most; the suit hides the body, so the coat colour around the face is what carries the likeness.",
+    "still": "a cat in a space suit floating by a spaceship window with Earth behind",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Miso (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-astronaut",
+    "poster": "media/pet-astronaut/poster.jpg",
+    "refs": [
+      "media/pet-astronaut/ref-1.jpg",
+      "media/pet-astronaut/ref-2.jpg",
+      "media/pet-astronaut/ref-3.jpg",
+      "media/pet-astronaut/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-birthday-party",
+    "name": "Pet Birthday",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "[1] sits at a little table wearing a tiny striped party hat, colourful balloons behind, a small birthday cake with three lit candles in front. Warm home light, gentle push-in.",
+      "[1] looks up at the camera next to the cake, tilts its head and makes one small happy sound in its own natural voice. Soft focus on the candles, cosy birthday mood."
+    ],
+    "prompt": "Shot 1: [1] sits at a little table wearing a tiny striped party hat, colourful balloons behind, a small birthday cake with three lit candles in front. Warm home light, gentle push-in.\nShot 2: [1] looks up at the camera next to the cake, tilts its head and makes one small happy sound in its own natural voice. Soft focus on the candles, cosy birthday mood.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Your pet sits at a little table and looks up into the camera under a tiny party hat, so a photo taken from slightly above, with ears and eyes sharp, matters most; one of it sitting upright shows how it holds itself beside the cake.",
+    "still": "a corgi in a party hat behind a birthday cake with balloons",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-birthday-party",
+    "poster": "media/pet-birthday-party/poster.jpg",
+    "refs": [
+      "media/pet-birthday-party/ref-1.jpg",
+      "media/pet-birthday-party/ref-2.jpg",
+      "media/pet-birthday-party/ref-3.jpg",
+      "media/pet-birthday-party/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-chef",
+    "name": "Pet Chef",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "[1] wearing a small white chef’s hat sits up at a cosy kitchen counter behind a frying pan with vegetables sizzling, steam rising, warm morning light. Sizzling sound.",
+      "[1] sits next to a finished plate of colourful stir-fry and looks proudly at the camera, the chef’s hat slightly tilted."
+    ],
+    "prompt": "Shot 1: [1] wearing a small white chef’s hat sits up at a cosy kitchen counter behind a frying pan with vegetables sizzling, steam rising, warm morning light. Sizzling sound.\nShot 2: [1] sits next to a finished plate of colourful stir-fry and looks proudly at the camera, the chef’s hat slightly tilted.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The chef’s hat sits on your pet’s head and the second shot is a close, proud look into the camera, so a sharp face-on photo with both ears in frame matters most; add one side view so the coat and size hold at the counter.",
+    "still": "a ginger cat in a chef’s hat at a stove with a pan of vegetables",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Miso (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-chef",
+    "poster": "media/pet-chef/poster.jpg",
+    "refs": [
+      "media/pet-chef/ref-1.jpg",
+      "media/pet-chef/ref-2.jpg",
+      "media/pet-chef/ref-3.jpg",
+      "media/pet-chef/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-christmas-morning",
+    "name": "Pet Christmas",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "Christmas morning in a cosy living room: [1] wearing a small red knitted scarf sits beside a glowing Christmas tree, curiously sniffing a present wrapped in red paper with a gold ribbon. Warm fairy lights, soft morning light.",
+      "Close-up in the same living room, the lit Christmas tree glowing behind: [1], still in its red scarf, grabs the gold ribbon and pulls the wrapping paper open, scraps of red paper flying, then looks up at the camera."
+    ],
+    "prompt": "Shot 1: Christmas morning in a cosy living room: [1] wearing a small red knitted scarf sits beside a glowing Christmas tree, curiously sniffing a present wrapped in red paper with a gold ribbon. Warm fairy lights, soft morning light.\nShot 2: Close-up in the same living room, the lit Christmas tree glowing behind: [1], still in its red scarf, grabs the gold ribbon and pulls the wrapping paper open, scraps of red paper flying, then looks up at the camera.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The first shot is a side view of your pet nosing at the present and the scarf wraps its neck, so add a clear profile photo with the muzzle and the chest visible, next to a face-on one for the final look up.",
+    "still": "a corgi opening a red present by a Christmas tree",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-christmas-morning",
+    "poster": "media/pet-christmas-morning/poster.jpg",
+    "refs": [
+      "media/pet-christmas-morning/ref-1.jpg",
+      "media/pet-christmas-morning/ref-2.jpg",
+      "media/pet-christmas-morning/ref-3.jpg",
+      "media/pet-christmas-morning/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-comes-to-life",
+    "name": "Pet Comes to Life",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "[1] lies on a soft blanket on a sofa in warm afternoon light, blinks slowly, tilts its head and looks straight at the camera, breathing softly. Gentle push-in, cozy home, shallow depth of field."
+    ],
+    "prompt": "[1] lies on a soft blanket on a sofa in warm afternoon light, blinks slowly, tilts its head and looks straight at the camera, breathing softly. Gentle push-in, cozy home, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "This is one close, still shot of your pet lying down and meeting your eyes, so the photo that matters most is a sharp one at its eye level where the eye colour and the fur around the eyes are clear; a lying-down photo helps the pose.",
+    "still": "a corgi lying on a blanket on a sofa by a sunny window",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/pet-comes-to-life",
+    "poster": "media/pet-comes-to-life/poster.jpg",
+    "refs": [
+      "media/pet-comes-to-life/ref-1.jpg",
+      "media/pet-comes-to-life/ref-2.jpg",
+      "media/pet-comes-to-life/ref-3.jpg",
+      "media/pet-comes-to-life/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-family-portrait",
+    "name": "Pet Family Portrait",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your first pet",
+        "kind": "pet"
+      },
+      {
+        "slot": "[2]",
+        "role": "your second pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "[1] and [2] sit side by side on a soft grey sofa with cushions in a cosy living room, like a family portrait; [2] glances at [1], then both look straight at the camera. Warm lamp light, gentle push-in."
+    ],
+    "prompt": "[1] and [2] sit side by side on a soft grey sofa with cushions in a cosy living room, like a family portrait; [2] glances at [1], then both look straight at the camera. Warm lamp light, gentle push-in.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": false,
+    "photoTip": "Two pets share one sofa, so the studio has to tell them apart: give each a face-on photo and one that shows its size next to something familiar, so the bigger one stays bigger when they sit side by side.",
+    "still": "a corgi and a ginger cat sitting together on a grey sofa",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Biscuit and Miso (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-family-portrait",
+    "poster": "media/pet-family-portrait/poster.jpg",
+    "refs": [
+      "media/pet-family-portrait/ref-1.jpg",
+      "media/pet-family-portrait/ref-2.jpg",
+      "media/pet-family-portrait/ref-3.jpg",
+      "media/pet-family-portrait/ref-4.jpg",
+      "media/pet-family-portrait/ref-5.jpg",
+      "media/pet-family-portrait/ref-6.jpg",
+      "media/pet-family-portrait/ref-7.jpg",
+      "media/pet-family-portrait/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "pet-halloween-costume",
+    "name": "Pet Costume",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "[1] sits on a wooden porch at dusk wearing a soft orange pumpkin costume, carved jack-o'-lanterns glowing on the steps, dry leaves around. Slow push-in, warm candlelight.",
+      "[1] looks up at the camera next to a bowl of wrapped candy, tilts its head and makes one small happy sound in its own natural voice. Cozy Halloween night, shallow depth of field."
+    ],
+    "prompt": "Shot 1: [1] sits on a wooden porch at dusk wearing a soft orange pumpkin costume, carved jack-o'-lanterns glowing on the steps, dry leaves around. Slow push-in, warm candlelight.\nShot 2: [1] looks up at the camera next to a bowl of wrapped candy, tilts its head and makes one small happy sound in its own natural voice. Cozy Halloween night, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 6,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The pumpkin costume covers your pet’s body, so its face and ears do all the work: use a close, well-lit front photo where the eyes catch the light, and one of it sitting so the costume fits its real shape.",
+    "still": "a corgi in an orange costume on porch steps with jack-o’-lanterns",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with an earlier wording of this template's prompt that asked for a bark.",
+    "url": "https://refvid.com/pet-halloween-costume",
+    "poster": "media/pet-halloween-costume/poster.jpg",
+    "refs": [
+      "media/pet-halloween-costume/ref-1.jpg",
+      "media/pet-halloween-costume/ref-2.jpg",
+      "media/pet-halloween-costume/ref-3.jpg",
+      "media/pet-halloween-costume/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-memorial",
+    "name": "Pet Memorial",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "A sunlit meadow of tall wildflowers under a warm golden sky, a soft rainbow arching in the distance: [1] bursts out of the flowers at full zoomies straight toward the camera, ears flapping, tongue out, a red and white striped sock clamped proudly in its mouth.",
+      "Close-up in the same meadow at golden hour, the rainbow glowing behind: [1] skids to a stop, drops the striped sock on the grass, sits down, tilts its head at the camera and wags its tail, looking very pleased with itself."
+    ],
+    "prompt": "Shot 1: A sunlit meadow of tall wildflowers under a warm golden sky, a soft rainbow arching in the distance: [1] bursts out of the flowers at full zoomies straight toward the camera, ears flapping, tongue out, a red and white striped sock clamped proudly in its mouth.\nShot 2: Close-up in the same meadow at golden hour, the rainbow glowing behind: [1] skids to a stop, drops the striped sock on the grass, sits down, tilts its head at the camera and wags its tail, looking very pleased with itself.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "Your pet runs straight at the camera with ears flying and a sock in its mouth, so a photo of it running or playing with its mouth open helps most if you have one; old, slightly soft phone photos still work as long as the face is there.",
+    "still": "a golden retriever running through a flower meadow under a rainbow",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Captain (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-memorial",
+    "poster": "media/pet-memorial/poster.jpg",
+    "refs": [
+      "media/pet-memorial/ref-1.jpg",
+      "media/pet-memorial/ref-2.jpg",
+      "media/pet-memorial/ref-3.jpg",
+      "media/pet-memorial/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-news-anchor",
+    "name": "Pet News Anchor",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "A TV news studio with bright lights and a city skyline on the screen behind: [1] sits upright behind the news desk wearing a small red tie, looks into the camera and says in a serious newsreader voice: \"Good evening. Tonight’s top story: dinner is late again.\""
+    ],
+    "prompt": "A TV news studio with bright lights and a city skyline on the screen behind: [1] sits upright behind the news desk wearing a small red tie, looks into the camera and says in a serious newsreader voice: \"Good evening. Tonight’s top story: dinner is late again.\"",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "Behind the news desk only your pet’s head, neck and chest show, with the tie at its collar, so use a front photo of it sitting tall with the chest visible; a calm, serious face reads better for the headline than a playful one.",
+    "still": "a corgi in a red tie at a news desk with a city skyline at night",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-news-anchor",
+    "poster": "media/pet-news-anchor/poster.jpg",
+    "refs": [
+      "media/pet-news-anchor/ref-1.jpg",
+      "media/pet-news-anchor/ref-2.jpg",
+      "media/pet-news-anchor/ref-3.jpg",
+      "media/pet-news-anchor/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-ring-bearer",
+    "name": "Pet Ring Bearer",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "A garden wedding in soft afternoon light: [1] wearing a small flower collar walks down the aisle between rows of white chairs toward the camera, carrying a little basket with a ring box in its mouth, guests on both sides turning to smile, petals on the grass."
+    ],
+    "prompt": "A garden wedding in soft afternoon light: [1] wearing a small flower collar walks down the aisle between rows of white chairs toward the camera, carrying a little basket with a ring box in its mouth, guests on both sides turning to smile, petals on the grass.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "Your pet walks the whole aisle toward the camera carrying the basket in its mouth, so a full-body photo of it walking or standing, taken head-on at its height, matters most; a clear view of the neck helps the flower collar sit right.",
+    "still": "a corgi walking down a garden wedding aisle between the guests",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-ring-bearer",
+    "poster": "media/pet-ring-bearer/poster.jpg",
+    "refs": [
+      "media/pet-ring-bearer/ref-1.jpg",
+      "media/pet-ring-bearer/ref-2.jpg",
+      "media/pet-ring-bearer/ref-3.jpg",
+      "media/pet-ring-bearer/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-runway-walk",
+    "name": "Pet Runway",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "[1] walks confidently down a glossy fashion runway toward the camera under bright spotlights, photographers on both sides with camera flashes popping, then stops at the end and poses. Low camera, crowd murmur and shutter clicks."
+    ],
+    "prompt": "[1] walks confidently down a glossy fashion runway toward the camera under bright spotlights, photographers on both sides with camera flashes popping, then stops at the end and poses. Low camera, crowd murmur and shutter clicks.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The camera sits low as your pet struts the length of the catwalk, so its legs and gait carry this one: add a full-body photo from the front at floor level and one from the side so its build and coat pattern stay true mid-stride.",
+    "still": "a corgi walking a catwalk between rows of photographers",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-runway-walk",
+    "poster": "media/pet-runway-walk/poster.jpg",
+    "refs": [
+      "media/pet-runway-walk/ref-1.jpg",
+      "media/pet-runway-walk/ref-2.jpg",
+      "media/pet-runway-walk/ref-3.jpg",
+      "media/pet-runway-walk/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "pet-underwater-swim",
+    "name": "Pet Underwater",
+    "category": "pet",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your pet",
+        "kind": "pet"
+      }
+    ],
+    "shots": [
+      "Underwater in clear turquoise sea, [1] swims toward the camera with its legs paddling and its eyes open, sunbeams rippling across it, small bubbles rising, its coat drifting gently in the water."
+    ],
+    "prompt": "Underwater in clear turquoise sea, [1] swims toward the camera with its legs paddling and its eyes open, sunbeams rippling across it, small bubbles rising, its coat drifting gently in the water.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "Underwater the coat floats and looks darker, so the face and markings have to be unmistakable: a sharp front photo with eyes open, plus one that shows the coat’s true length and colour in daylight, gives the studio what it needs.",
+    "still": "a corgi swimming underwater in a turquoise pool",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Biscuit (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/pet-underwater-swim",
+    "poster": "media/pet-underwater-swim/poster.jpg",
+    "refs": [
+      "media/pet-underwater-swim/ref-1.jpg",
+      "media/pet-underwater-swim/ref-2.jpg",
+      "media/pet-underwater-swim/ref-3.jpg",
+      "media/pet-underwater-swim/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "plush-adventure",
+    "name": "Plush Adventure",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your plushie",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "Stop-motion feel: [1] sits on a wooden seat of an old yellow city tram by the window, the street sliding past outside, morning light.",
+      "[1] sits at a tiny café table next to a cup of cocoa with whipped cream, turning its head toward the camera.",
+      "[1] sits on a stone bridge railing watching a river sunset, the city lights coming on behind."
+    ],
+    "prompt": "Shot 1: Stop-motion feel: [1] sits on a wooden seat of an old yellow city tram by the window, the street sliding past outside, morning light.\nShot 2: [1] sits at a tiny café table next to a cup of cocoa with whipped cream, turning its head toward the camera.\nShot 3: [1] sits on a stone bridge railing watching a river sunset, the city lights coming on behind.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "Your plushie is seen sitting in all three places, from the side on the tram and from behind on the bridge, so photograph it sitting up from the front, side and back; keep any scarf, bow or patch on so those details travel with it.",
+    "still": "a teddy bear in a red scarf sitting by a tram window",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Bobo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/plush-adventure",
+    "poster": "media/plush-adventure/poster.jpg",
+    "refs": [
+      "media/plush-adventure/ref-1.jpg",
+      "media/plush-adventure/ref-2.jpg",
+      "media/plush-adventure/ref-3.jpg",
+      "media/plush-adventure/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "podcast-host",
+    "name": "Podcast Host",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Medium shot of [1] at a podcast studio desk with a microphone on a boom arm and headphones on, warm lamp light and acoustic panels behind, leaning in and saying with a smile: \"Welcome back to Small Brands, Big Stories.\""
+    ],
+    "prompt": "Medium shot of [1] at a podcast studio desk with a microphone on a boom arm and headphones on, warm lamp light and acoustic panels behind, leaning in and saying with a smile: \"Welcome back to Small Brands, Big Stories.\"",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "Headphones go over your ears and you lean in toward a boom mic, so show your hairline and ears clearly in a front photo and add a three-quarter view; if you wear glasses on your show, wear them in the photos too.",
+    "still": "a man in headphones talking into a podcast microphone at a desk",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/podcast-host",
+    "poster": "media/podcast-host/poster.jpg",
+    "refs": [
+      "media/podcast-host/ref-1.jpg",
+      "media/podcast-host/ref-2.jpg",
+      "media/podcast-host/ref-3.jpg",
+      "media/podcast-host/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "product-360-turntable",
+    "name": "Product 360",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "[1], matching the reference appearance and proportions, is on a circular white studio turntable against a light grey seamless background, under soft even studio light, with the entire product in sharp focus."
+    ],
+    "prompt": "[1], matching the reference appearance and proportions, is on a circular white studio turntable against a light grey seamless background, under soft even studio light, with the entire product in sharp focus.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": false,
+    "photoTip": "Every side faces the camera once as it turns, so photograph the product at the same height from the front, both sides and the back, on a plain background; shoppers rarely see the back, so include it if it carries a label or detail.",
+    "still": "a grey and orange running shoe on a plain light grey backdrop",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-360-turntable",
+    "poster": "media/product-360-turntable/poster.jpg",
+    "refs": [
+      "media/product-360-turntable/ref-1.jpg",
+      "media/product-360-turntable/ref-2.jpg",
+      "media/product-360-turntable/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-3d-billboard",
+    "name": "3D Billboard",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A curved 3D LED billboard wraps the corner of a tall city building at dusk, seen from the street below: a giant [1] fills the screen, turns slowly, then appears to push out beyond the screen’s edge over the street in forced perspective while traffic moves below. Anamorphic CGI ad style, the camera tilting up slowly, city lights."
+    ],
+    "prompt": "A curved 3D LED billboard wraps the corner of a tall city building at dusk, seen from the street below: a giant [1] fills the screen, turns slowly, then appears to push out beyond the screen’s edge over the street in forced perspective while traffic moves below. Anamorphic CGI ad style, the camera tilting up slowly, city lights.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Your product is blown up to building size and turns before it pushes out of the screen, so any blur or dust shows: use crisp, high-resolution photos against a plain background, with a front view and a three-quarter view for the turn.",
+    "still": "a black coffee bag on a giant 3D billboard on a city building at dusk",
+    "caption": "Made with RefVid on Kling 4 from 4 reference photos of EMBER (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-3d-billboard",
+    "poster": "media/product-3d-billboard/poster.jpg",
+    "refs": [
+      "media/product-3d-billboard/ref-1.jpg",
+      "media/product-3d-billboard/ref-2.jpg",
+      "media/product-3d-billboard/ref-3.jpg",
+      "media/product-3d-billboard/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "product-black-friday",
+    "name": "Black Friday",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A dark studio set lit by pink and blue neon tubes, stacks of black gift boxes with satin ribbons; [1] sits on top of the tallest box as the camera rises slowly toward it.",
+      "Slow push-in on [1], neon reflections sliding across it, the label sharp and centred, glittering confetti drifting down. Glossy, premium, high contrast."
+    ],
+    "prompt": "Shot 1: A dark studio set lit by pink and blue neon tubes, stacks of black gift boxes with satin ribbons; [1] sits on top of the tallest box as the camera rises slowly toward it.\nShot 2: Slow push-in on [1], neon reflections sliding across it, the label sharp and centred, glittering confetti drifting down. Glossy, premium, high contrast.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The camera rises to your product on a stack of gift boxes and then pushes in until the label sits dead centre, so lead with a straight-on, glare-free photo of the label; a view of the top and sides lets the neon reflections wrap around the right shape.",
+    "still": "a square perfume bottle on stacked black gift boxes in neon light",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of NOIR 07 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-black-friday",
+    "poster": "media/product-black-friday/poster.jpg",
+    "refs": [
+      "media/product-black-friday/ref-1.jpg",
+      "media/product-black-friday/ref-2.jpg",
+      "media/product-black-friday/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-bullet-time",
+    "name": "Bullet Time",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Bullet time: [1] hangs frozen in mid-air inside a burst of crystal-clear water droplets and splashes, every drop suspended and perfectly still, while the camera orbits smoothly half a circle around it and ends with the label facing the lens. Soft blue-white gradient background, bright studio light, crisp macro detail."
+    ],
+    "prompt": "Bullet time: [1] hangs frozen in mid-air inside a burst of crystal-clear water droplets and splashes, every drop suspended and perfectly still, while the camera orbits smoothly half a circle around it and ends with the label facing the lens. Soft blue-white gradient background, bright studio light, crisp macro detail.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The camera orbits half a circle around your product and stops on the label, so the back and sides are on screen along the way: add photos of the back and one side next to a sharp label shot, with no hand holding it.",
+    "still": "a serum bottle frozen mid-air in a burst of water droplets",
+    "caption": "Made with RefVid on Kling 4 from 3 reference photos of LUMEN (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-bullet-time",
+    "poster": "media/product-bullet-time/poster.jpg",
+    "refs": [
+      "media/product-bullet-time/ref-1.jpg",
+      "media/product-bullet-time/ref-2.jpg",
+      "media/product-bullet-time/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-christmas-gift",
+    "name": "Christmas Gift",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A white gift box with a red satin ribbon sits under a glowing Christmas tree, warm fairy-light bokeh; a pair of hands pulls the ribbon loose and lifts the lid.",
+      "Looking into the open box: [1] rests on crisp white tissue paper, the label sharp and facing the camera, golden lights twinkling around it as the camera pushes in slowly."
+    ],
+    "prompt": "Shot 1: A white gift box with a red satin ribbon sits under a glowing Christmas tree, warm fairy-light bokeh; a pair of hands pulls the ribbon loose and lifts the lid.\nShot 2: Looking into the open box: [1] rests on crisp white tissue paper, the label sharp and facing the camera, golden lights twinkling around it as the camera pushes in slowly.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The second shot looks down into the open gift box, where your product lies on tissue paper label up, so include a photo taken from slightly above with the label readable, and shoot it on its own so the gift box is the only box in the video.",
+    "still": "hands opening a white gift box with a red ribbon by Christmas lights",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of NOIR 07 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-christmas-gift",
+    "poster": "media/product-christmas-gift/poster.jpg",
+    "refs": [
+      "media/product-christmas-gift/ref-1.jpg",
+      "media/product-christmas-gift/ref-2.jpg",
+      "media/product-christmas-gift/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-flat-lay",
+    "name": "Flat Lay",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Top-down flat lay on a warm beige linen surface: [1] lies in the centre as three or four small props chosen for this exact product, everyday things its buyers use alongside it in colours that suit it, slide into the frame one by one around it. Soft even daylight."
+    ],
+    "prompt": "Top-down flat lay on a warm beige linen surface: [1] lies in the centre as three or four small props chosen for this exact product, everyday things its buyers use alongside it in colours that suit it, slide into the frame one by one around it. Soft even daylight.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": false,
+    "photoTip": "Everything is filmed straight down, so the photo that counts is your product lying flat, shot from directly above with the label up; one side view helps the clip keep its thickness and the way it rests on the linen.",
+    "still": "a black coffee bag and a cup of coffee seen from above on beige",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of EMBER (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/product-flat-lay",
+    "poster": "media/product-flat-lay/poster.jpg",
+    "refs": [
+      "media/product-flat-lay/ref-1.jpg",
+      "media/product-flat-lay/ref-2.jpg",
+      "media/product-flat-lay/ref-3.jpg",
+      "media/product-flat-lay/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "product-floating",
+    "name": "Floating Product",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "[1] floats weightlessly in mid-air against a soft peach-to-lavender gradient background, turning slowly through half a turn while drifting gently up and down, a soft round shadow on the floor below. Zero gravity, bright soft studio light, locked-off camera, crisp detail on the label."
+    ],
+    "prompt": "[1] floats weightlessly in mid-air against a soft peach-to-lavender gradient background, turning slowly through half a turn while drifting gently up and down, a soft round shadow on the floor below. Zero gravity, bright soft studio light, locked-off camera, crisp detail on the label.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Your product turns through half a turn as it floats, so the clip has to know its back as well as its front: give a clean front shot with the label, then the back and one side, ideally against a plain background.",
+    "still": "a grey and orange running shoe floating above its shadow",
+    "caption": "Made with RefVid on Kling 4 from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-floating",
+    "poster": "media/product-floating/poster.jpg",
+    "refs": [
+      "media/product-floating/ref-1.jpg",
+      "media/product-floating/ref-2.jpg",
+      "media/product-floating/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-hero-reveal",
+    "name": "Product Reveal",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Darkness, then a narrow beam of warm light sweeps slowly across [1] standing on a black stone pedestal, catching its edges and reflections. Low-key, cinematic, wisps of haze.",
+      "Slow push-in on [1] as the light settles, the label sharp and centred, deep black background."
+    ],
+    "prompt": "Shot 1: Darkness, then a narrow beam of warm light sweeps slowly across [1] standing on a black stone pedestal, catching its edges and reflections. Low-key, cinematic, wisps of haze.\nShot 2: Slow push-in on [1] as the light settles, the label sharp and centred, deep black background.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "A thin beam of light rakes across the edges and finish before the push-in to the label, so show the material honestly: one front photo with the label sharp, and one angled shot where light catches its edges, gloss or texture.",
+    "still": "a perfume bottle on a black plinth lit by a beam of light",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of NOIR 07 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-hero-reveal",
+    "poster": "media/product-hero-reveal/poster.jpg",
+    "refs": [
+      "media/product-hero-reveal/ref-1.jpg",
+      "media/product-hero-reveal/ref-2.jpg",
+      "media/product-hero-reveal/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-in-hand-ugc",
+    "name": "UGC Ad",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "the presenter",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Handheld selfie-style video in a bright room at home: [1] holds [2] up next to the face, smiles at the phone camera and says: \"Okay, I have to show you this one.\"",
+      "Close-up of [2] in [1]’s hand, turned slowly so the label faces the camera; then [1] looks back at the camera and nods. Natural daylight."
+    ],
+    "prompt": "Shot 1: Handheld selfie-style video in a bright room at home: [1] holds [2] up next to the face, smiles at the phone camera and says: \"Okay, I have to show you this one.\"\nShot 2: Close-up of [2] in [1]’s hand, turned slowly so the label faces the camera; then [1] looks back at the camera and nods. Natural daylight.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The presenter holds your product up beside their face, then turns it in close-up, so give a clear face-on photo of the presenter and a straight-on label shot of the product; one picture of it in a hand helps the size come out right.",
+    "still": "a smiling woman holding a serum bottle up to the camera",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 7 reference photos of Mia and LUMEN (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/product-in-hand-ugc",
+    "poster": "media/product-in-hand-ugc/poster.jpg",
+    "refs": [
+      "media/product-in-hand-ugc/ref-1.jpg",
+      "media/product-in-hand-ugc/ref-2.jpg",
+      "media/product-in-hand-ugc/ref-3.jpg",
+      "media/product-in-hand-ugc/ref-4.jpg",
+      "media/product-in-hand-ugc/ref-5.jpg",
+      "media/product-in-hand-ugc/ref-6.jpg",
+      "media/product-in-hand-ugc/ref-7.jpg"
+    ]
+  },
+  {
+    "slug": "product-ingredient-splash",
+    "name": "Ingredient Splash",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Slow motion: [1] stands in the centre against a bright background in its pack’s main colour while its key ingredients, the ones its label names, burst up from below and tumble around it, droplets flying through the light, then they fall away and [1] stands clean with the label facing the camera. Bright studio light, crisp detail."
+    ],
+    "prompt": "Slow motion: [1] stands in the centre against a bright background in its pack’s main colour while its key ingredients, the ones its label names, burst up from below and tumble around it, droplets flying through the light, then they fall away and [1] stands clean with the label facing the camera. Bright studio light, crisp detail.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The background takes your pack’s main colour and the ingredients that fly up are the ones printed on it, so the key photo is the front with the ingredient names and true colours readable, not a dim or tinted shot.",
+    "still": "a yellow drink can among lemon slices, mint leaves and ice cubes",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of SOL (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/product-ingredient-splash",
+    "poster": "media/product-ingredient-splash/poster.jpg",
+    "refs": [
+      "media/product-ingredient-splash/ref-1.jpg",
+      "media/product-ingredient-splash/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "product-lifestyle-home",
+    "name": "Lifestyle at Home",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A calm sunlit bedroom: the camera glides slowly past linen curtains and a potted plant toward [1] standing on a wooden dresser by the window.",
+      "The camera settles on [1], the label sharp, soft morning light and gentle shadows of leaves moving across it."
+    ],
+    "prompt": "Shot 1: A calm sunlit bedroom: the camera glides slowly past linen curtains and a potted plant toward [1] standing on a wooden dresser by the window.\nShot 2: The camera settles on [1], the label sharp, soft morning light and gentle shadows of leaves moving across it.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "The camera glides across a bedroom and settles on your product standing on a dresser, so use a photo of it upright at eye level with the label facing out; shots in soft daylight help it sit naturally in the morning light.",
+    "still": "a perfume bottle on a bedroom dresser by a window",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of NOIR 07 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-lifestyle-home",
+    "poster": "media/product-lifestyle-home/poster.jpg",
+    "refs": [
+      "media/product-lifestyle-home/ref-1.jpg",
+      "media/product-lifestyle-home/ref-2.jpg",
+      "media/product-lifestyle-home/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-petal-fall",
+    "name": "Petal Fall",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Slow motion: soft pink rose petals drift down through warm light around [1], which stands on a pale stone pedestal against a blush-pink background; a few petals land beside it as the camera pushes in gently until the label fills the frame. Dreamy, soft-focus background, beauty-ad style."
+    ],
+    "prompt": "Slow motion: soft pink rose petals drift down through warm light around [1], which stands on a pale stone pedestal against a blush-pink background; a few petals land beside it as the camera pushes in gently until the label fills the frame. Dreamy, soft-focus background, beauty-ad style.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The camera pushes in until the label fills the whole frame, so your label photo has to hold up close, with small print and finish visible; add a full view of it standing upright, the way it will stand on the stone pedestal.",
+    "still": "a serum bottle on a stone plinth with pink petals falling",
+    "caption": "Made with RefVid on Kling 4 from 3 reference photos of LUMEN (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-petal-fall",
+    "poster": "media/product-petal-fall/poster.jpg",
+    "refs": [
+      "media/product-petal-fall/ref-1.jpg",
+      "media/product-petal-fall/ref-2.jpg",
+      "media/product-petal-fall/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-unboxing",
+    "name": "Unboxing",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Top-down shot of a plain kraft box on a light wooden table in soft daylight; two hands lift the lid and fold back white tissue paper. Paper rustle.",
+      "Close-up as the hands lift [1] out of the box and hold it up, turning it slowly so the label faces the camera.",
+      "[1] stands on the table next to the open box, the camera gently pushing in. Clean, bright, shallow depth of field."
+    ],
+    "prompt": "Shot 1: Top-down shot of a plain kraft box on a light wooden table in soft daylight; two hands lift the lid and fold back white tissue paper. Paper rustle.\nShot 2: Close-up as the hands lift [1] out of the box and hold it up, turning it slowly so the label faces the camera.\nShot 3: [1] stands on the table next to the open box, the camera gently pushing in. Clean, bright, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Hands lift your product out of a kraft box and turn it toward the camera, so show every side it turns through: the front label, the back and the base, each shot on its own, out of any box.",
+    "still": "hands opening a cardboard box with white tissue paper inside",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of LUMEN (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-unboxing",
+    "poster": "media/product-unboxing/poster.jpg",
+    "refs": [
+      "media/product-unboxing/ref-1.jpg",
+      "media/product-unboxing/ref-2.jpg",
+      "media/product-unboxing/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "product-water-splash",
+    "name": "Water Splash",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Slow motion: [1] drops into a tank of crystal-clear water against a soft blue gradient background, a burst of bubbles and droplets exploding around it, then it settles upright with the label facing the camera. Bright studio light, macro detail."
+    ],
+    "prompt": "Slow motion: [1] drops into a tank of crystal-clear water against a soft blue gradient background, a burst of bubbles and droplets exploding around it, then it settles upright with the label facing the camera. Bright studio light, macro detail.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "Your product plunges into water and settles upright, so it needs a full standing view from cap to base with the label straight on; skip photos where wet glare or reflections hide the print.",
+    "still": "a serum bottle plunging into water with a splash",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of LUMEN (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/product-water-splash",
+    "poster": "media/product-water-splash/poster.jpg",
+    "refs": [
+      "media/product-water-splash/ref-1.jpg",
+      "media/product-water-splash/ref-2.jpg",
+      "media/product-water-splash/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "rap-duo-booth",
+    "name": "Rap Duo",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your rap partner",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Inside a small music studio booth with seamless bright orange walls and floor, evenly lit from the front, two vocal microphones on stands. [1] and [2] stand side by side in streetwear facing the camera and rap a fast verse over a hard trap beat, nodding and moving their hands with the rhythm. [1] raps: \"Same face every frame, yeah we never switch it up.\" Then [2] raps: \"Two photos in and now the whole world's watching us.\" Then they rap together, grinning. Static vertical medium shot, live performance feel."
+    ],
+    "prompt": "Inside a small music studio booth with seamless bright orange walls and floor, evenly lit from the front, two vocal microphones on stands. [1] and [2] stand side by side in streetwear facing the camera and rap a fast verse over a hard trap beat, nodding and moving their hands with the rhythm. [1] raps: \"Same face every frame, yeah we never switch it up.\" Then [2] raps: \"Two photos in and now the whole world's watching us.\" Then they rap together, grinning. Static vertical medium shot, live performance feel.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 15,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Both of you face the camera side by side and rap in a medium shot, so each person needs a sharp front-on face photo with the mouth uncovered, plus a waist-up picture so your heights and builds look right next to each other.",
+    "still": "a woman and a man at two microphones in front of an orange wall",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Mia and Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/rap-duo-booth",
+    "poster": "media/rap-duo-booth/poster.jpg",
+    "refs": [
+      "media/rap-duo-booth/ref-1.jpg",
+      "media/rap-duo-booth/ref-2.jpg",
+      "media/rap-duo-booth/ref-3.jpg",
+      "media/rap-duo-booth/ref-4.jpg",
+      "media/rap-duo-booth/ref-5.jpg",
+      "media/rap-duo-booth/ref-6.jpg",
+      "media/rap-duo-booth/ref-7.jpg",
+      "media/rap-duo-booth/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "skincare-texture-macro",
+    "name": "Skincare Texture",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your product",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Extreme macro: a single glossy dollop of [1]’s formula, in its own colour and texture, lands on a smooth pale stone surface and settles slowly. Soft daylight, creamy background.",
+      "[1] stands on the pale stone next to a few pieces of its key ingredient, the one its label names, in soft morning window light, the camera pushing in gently until the label fills the frame."
+    ],
+    "prompt": "Shot 1: Extreme macro: a single glossy dollop of [1]’s formula, in its own colour and texture, lands on a smooth pale stone surface and settles slowly. Soft daylight, creamy background.\nShot 2: [1] stands on the pale stone next to a few pieces of its key ingredient, the one its label names, in soft morning window light, the camera pushing in gently until the label fills the frame.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The first shot is the formula itself, so add a photo of a swatch or dollop that shows its real colour and texture, then a sharp front shot of the jar, tube or bottle, because the camera ends with the label filling the frame.",
+    "still": "a drop of golden serum falling onto a white surface, close up",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of LUMEN (an AI-made subject), with an earlier wording of this template's prompt.",
+    "url": "https://refvid.com/skincare-texture-macro",
+    "poster": "media/skincare-texture-macro/poster.jpg",
+    "refs": [
+      "media/skincare-texture-macro/ref-1.jpg",
+      "media/skincare-texture-macro/ref-2.jpg",
+      "media/skincare-texture-macro/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "sneaker-street-walk",
+    "name": "Sneaker Ad",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your shoes",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Low camera at ankle height tracking alongside a pair of feet wearing [1] as they walk briskly down a sunlit city sidewalk, shadows of passers-by, shallow depth of field.",
+      "Close-up of [1] landing mid-step on the pavement, a little dust lifting, the camera slowing to a stop beside it."
+    ],
+    "prompt": "Shot 1: Low camera at ankle height tracking alongside a pair of feet wearing [1] as they walk briskly down a sunlit city sidewalk, shadows of passers-by, shallow depth of field.\nShot 2: Close-up of [1] landing mid-step on the pavement, a little dust lifting, the camera slowing to a stop beside it.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The low camera tracks the shoes from the side and then catches one landing in close-up, so the outer profile with the sole edge matters most; a photo of the pair being worn helps the stride and fit look natural.",
+    "still": "running shoes mid-stride on a city pavement, close up",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/sneaker-street-walk",
+    "poster": "media/sneaker-street-walk/poster.jpg",
+    "refs": [
+      "media/sneaker-street-walk/ref-1.jpg",
+      "media/sneaker-street-walk/ref-2.jpg",
+      "media/sneaker-street-walk/ref-3.jpg"
+    ]
+  },
+  {
+    "slug": "superhero-landing",
+    "name": "Superhero Landing",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A stormy evening over a city: [1] in an original dark blue armoured suit with silver lines drops from the sky and lands on a rooftop in a three-point landing, one fist on the concrete, cracks spreading and dust blowing outward.",
+      "[1] rises slowly from the landing and looks straight into the camera, wind pulling at the suit, lightning flashing behind. Low angle, cinematic."
+    ],
+    "prompt": "Shot 1: A stormy evening over a city: [1] in an original dark blue armoured suit with silver lines drops from the sky and lands on a rooftop in a three-point landing, one fist on the concrete, cracks spreading and dust blowing outward.\nShot 2: [1] rises slowly from the landing and looks straight into the camera, wind pulling at the suit, lightning flashing behind. Low angle, cinematic.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "The suit replaces your clothes, so your face carries the whole likeness: a sharp face-on photo for the final stare into the camera, plus one from slightly below or the side, since the rise is filmed from a low angle.",
+    "still": "a woman in a dark suit landing on a wet rooftop under a stormy sky",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/superhero-landing",
+    "poster": "media/superhero-landing/poster.jpg",
+    "refs": [
+      "media/superhero-landing/ref-1.jpg",
+      "media/superhero-landing/ref-2.jpg",
+      "media/superhero-landing/ref-3.jpg",
+      "media/superhero-landing/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "talking-head-ad",
+    "name": "Talking Head Ad",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "the presenter",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Medium close-up of [1] sitting in a bright home office, looking straight into the camera, who says with a warm smile: \"Here is the one thing I wish I had known sooner.\" Soft window light, shallow depth of field."
+    ],
+    "prompt": "Medium close-up of [1] sitting in a bright home office, looking straight into the camera, who says with a warm smile: \"Here is the one thing I wish I had known sooner.\" Soft window light, shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The presenter talks straight to the lens in a medium close-up, so the face and mouth carry the clip: use front-on photos taken at eye level, with no sunglasses or hands near the mouth, and one with a natural smile.",
+    "still": "a smiling woman in a green jacket facing the camera at a table",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/talking-head-ad",
+    "poster": "media/talking-head-ad/poster.jpg",
+    "refs": [
+      "media/talking-head-ad/ref-1.jpg",
+      "media/talking-head-ad/ref-2.jpg",
+      "media/talking-head-ad/ref-3.jpg",
+      "media/talking-head-ad/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "tech-gadget-reveal",
+    "name": "Tech Reveal",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your device",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "[1] rests on a dark matte surface in near-darkness; a thin line of cool blue light traces its edges, then the light opens up and the camera glides in a slow arc around it, catching clean reflections on its surface, ending front-on with every detail sharp. Sleek tech-launch style, deep black background, subtle haze."
+    ],
+    "prompt": "[1] rests on a dark matte surface in near-darkness; a thin line of cool blue light traces its edges, then the light opens up and the camera glides in a slow arc around it, catching clean reflections on its surface, ending front-on with every detail sharp. Sleek tech-launch style, deep black background, subtle haze.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "Light first traces the outline, then the camera arcs round to end front-on, so give one dead-straight front photo with the screen or logo visible and one angled shot that shows the edges, ports and finish of the casing.",
+    "still": "white wireless earbuds in an open case glowing on a dark background",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of PULSE (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/tech-gadget-reveal",
+    "poster": "media/tech-gadget-reveal/poster.jpg",
+    "refs": [
+      "media/tech-gadget-reveal/ref-1.jpg",
+      "media/tech-gadget-reveal/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "thanksgiving-table",
+    "name": "Thanksgiving Toast",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "A long Thanksgiving dinner table in warm candlelight: a roasted turkey, bowls of sides, small pumpkins and autumn leaves, the camera gliding slowly along it toward [1] at the head of the table.",
+      "[1] stands, raises a glass of red wine toward the camera and says with a warm smile: \"To all of us, and to next year.\" Soft candlelight, quiet clinking of glasses."
+    ],
+    "prompt": "Shot 1: A long Thanksgiving dinner table in warm candlelight: a roasted turkey, bowls of sides, small pumpkins and autumn leaves, the camera gliding slowly along it toward [1] at the head of the table.\nShot 2: [1] stands, raises a glass of red wine toward the camera and says with a warm smile: \"To all of us, and to next year.\" Soft candlelight, quiet clinking of glasses.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "You stand at the head of the table and raise a glass to the camera, so a warm, front-facing photo with a natural smile matters most; one waist-up picture helps the clip get your shoulders and outfit right as you rise.",
+    "still": "a Thanksgiving table with a roast turkey, pumpkins, candles and wine",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/thanksgiving-table",
+    "poster": "media/thanksgiving-table/poster.jpg",
+    "refs": [
+      "media/thanksgiving-table/ref-1.jpg",
+      "media/thanksgiving-table/ref-2.jpg",
+      "media/thanksgiving-table/ref-3.jpg",
+      "media/thanksgiving-table/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "toy-comes-alive",
+    "name": "Toy Comes Alive",
+    "category": "thing",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your figure",
+        "kind": "thing"
+      }
+    ],
+    "shots": [
+      "[1] stands perfectly still on a wooden desk next to a pencil cup and a notebook in soft morning light, like a toy on display. Close-up at the toy’s eye level.",
+      "[1] comes to life: it blinks, looks around curiously, then takes a few small wobbly steps toward the camera and waves. It is still the same small painted toy, same material and colours. Shallow depth of field."
+    ],
+    "prompt": "Shot 1: [1] stands perfectly still on a wooden desk next to a pencil cup and a notebook in soft morning light, like a toy on display. Close-up at the toy’s eye level.\nShot 2: [1] comes to life: it blinks, looks around curiously, then takes a few small wobbly steps toward the camera and waves. It is still the same small painted toy, same material and colours. Shallow depth of field.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": false,
+    "photoTip": "The figure blinks, looks around and walks toward a camera at its own eye level, so shoot it at that height too: a straight-on photo of the face and eyes, plus its feet or base, so the first steps keep its real shape and paint.",
+    "still": "a fox figurine in a space suit on a desk beside pencils and books",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Pip (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/toy-comes-alive",
+    "poster": "media/toy-comes-alive/poster.jpg",
+    "refs": [
+      "media/toy-comes-alive/ref-1.jpg",
+      "media/toy-comes-alive/ref-2.jpg",
+      "media/toy-comes-alive/ref-3.jpg",
+      "media/toy-comes-alive/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "travel-vlog-walk",
+    "name": "Travel Vlog",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Handheld vlog shot: [1] walks down a sunny cobbled old-town street lined with cafés and pastel houses, holding the camera at arm’s length, smiling. Street sounds, light breeze.",
+      "[1] stops by a fountain and says to the camera: \"Okay, this little street is my favourite thing so far.\"",
+      "[1] turns the camera around to reveal a wide view over terracotta rooftops to the sea at golden hour."
+    ],
+    "prompt": "Shot 1: Handheld vlog shot: [1] walks down a sunny cobbled old-town street lined with cafés and pastel houses, holding the camera at arm’s length, smiling. Street sounds, light breeze.\nShot 2: [1] stops by a fountain and says to the camera: \"Okay, this little street is my favourite thing so far.\"\nShot 3: [1] turns the camera around to reveal a wide view over terracotta rooftops to the sea at golden hour.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The camera stays at arm’s length the whole time, so the clip leans on selfie-distance photos of your face from slightly above, in daylight; add a full-length one so the walk down the street keeps your build and clothes.",
+    "still": "a woman taking a selfie on a cobbled street in an Italian town",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/travel-vlog-walk",
+    "poster": "media/travel-vlog-walk/poster.jpg",
+    "refs": [
+      "media/travel-vlog-walk/ref-1.jpg",
+      "media/travel-vlog-walk/ref-2.jpg",
+      "media/travel-vlog-walk/ref-3.jpg",
+      "media/travel-vlog-walk/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "watch-macro",
+    "name": "Watch Macro",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your watch",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Extreme macro of [1]: the camera glides slowly across the dial as the seconds hand sweeps, light rolling over the polished case and the hour markers, then pulls back to show the whole watch resting on dark leather. Warm low-key light, shallow depth of field, luxurious detail."
+    ],
+    "prompt": "Extreme macro of [1]: the camera glides slowly across the dial as the seconds hand sweeps, light rolling over the polished case and the hour markers, then pulls back to show the whole watch resting on dark leather. Warm low-key light, shallow depth of field, luxurious detail.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": true,
+    "photoTip": "The camera starts in extreme close-up on the dial, so lead with a sharp, glare-free top view where the markers, hands and logo are legible; add a side view of the case and crown, and one with the strap laid out.",
+    "still": "a watch with a navy sunburst dial and silver hands, close up",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of ATLAS (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/watch-macro",
+    "poster": "media/watch-macro/poster.jpg",
+    "refs": [
+      "media/watch-macro/ref-1.jpg",
+      "media/watch-macro/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "wedding-save-the-date",
+    "name": "Save the Date",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      },
+      {
+        "slot": "[2]",
+        "role": "your partner",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "Late-afternoon light in a blooming rose garden: [1] and [2] walk hand in hand along a gravel path toward the camera, smiling at each other.",
+      "Medium shot: [2] whispers something to [1], who laughs and leans in; soft bokeh of flowers behind.",
+      "Close-up of their joined hands, a simple gold engagement ring catching the light."
+    ],
+    "prompt": "Shot 1: Late-afternoon light in a blooming rose garden: [1] and [2] walk hand in hand along a gravel path toward the camera, smiling at each other.\nShot 2: Medium shot: [2] whispers something to [1], who laughs and leans in; soft bokeh of flowers behind.\nShot 3: Close-up of their joined hands, a simple gold engagement ring catching the light.",
+    "model": "Kling 3.0 Omni",
+    "seconds": 10,
+    "ratio": "16:9",
+    "sound": false,
+    "photoTip": "You walk toward the camera hand in hand, then share a laugh in a medium shot, so each of you needs a clear, smiling face-on photo and a full-length one; for your real ring in the close-up, add a photo of your joined hands.",
+    "still": "a couple walking hand in hand along a rose garden path",
+    "caption": "Made with RefVid on Kling 3.0 Omni from 8 reference photos of Mia and Leo (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/wedding-save-the-date",
+    "poster": "media/wedding-save-the-date/poster.jpg",
+    "refs": [
+      "media/wedding-save-the-date/ref-1.jpg",
+      "media/wedding-save-the-date/ref-2.jpg",
+      "media/wedding-save-the-date/ref-3.jpg",
+      "media/wedding-save-the-date/ref-4.jpg",
+      "media/wedding-save-the-date/ref-5.jpg",
+      "media/wedding-save-the-date/ref-6.jpg",
+      "media/wedding-save-the-date/ref-7.jpg",
+      "media/wedding-save-the-date/ref-8.jpg"
+    ]
+  }
+]

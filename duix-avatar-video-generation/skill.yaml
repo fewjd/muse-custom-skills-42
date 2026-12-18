@@ -1,0 +1,5 @@
+name: "duix-avatar-video-generation"
+title: "DuiX Lip-Sync Video"
+description: "Turn a video of a person plus an audio file into a video where the person speaks the audio with matching lip movements, using duix-cli. Use when the user asks for lip sync (对口型), a talking-head video, or a digital human (数字人) speaking."
+category: "Work and knowledge"
+include_in_prompt: true

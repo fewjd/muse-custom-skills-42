@@ -1,0 +1,5 @@
+name: "motion_graphics_video"
+title: "Motion Graphics Video (/motion)"
+description: "Create a motion-graphics explainer video in Remotion with kinetic typography, original SVG vectors, the Jangkar mascot presenter, voice-over and word-by-word sticker subtitles, started by the /motion command plus a video title."
+category: "Work and knowledge"
+include_in_prompt: true

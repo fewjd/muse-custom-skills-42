@@ -1,0 +1,5 @@
+name: "facial-expression-prompting"
+title: "表情演技提示词"
+description: "Direct believable character performance in AI video prompts: micro-expressions, breathing rhythm, body-language leakage, emotional causal chain (trigger to residue). Use when expressions look exaggerated or stiff, for dialogue performance, or to add an acting block into an existing video prompt. Output prompts in Chinese for this user."
+category: "Work and knowledge"
+include_in_prompt: true

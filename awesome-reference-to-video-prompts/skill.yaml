@@ -1,0 +1,5 @@
+name: "awesome-reference-to-video-prompts"
+title: "参考图生视频提示词库"
+description: "71 tested reference-to-video prompts (CC BY 4.0, RefVid) that keep the same person, pet or product across shots using [1]/[2] photo slots; prompts.json in this folder. Use when the user wants a consistent character across multiple shots from reference photos, or a multi-shot video prompt without face changing. Adapt techniques to the built-in video model; it is not Seedance/Kling/Veo."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "media-use"
+title: "HyperFrames 媒体"
+description: "Add media to a HyperFrames video: presenter or avatar, footage, voice, music, sound effects. Says when HeyGen is needed and what is free."
+category: "Work and knowledge"
+include_in_prompt: true

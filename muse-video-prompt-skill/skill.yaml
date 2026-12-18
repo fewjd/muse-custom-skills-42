@@ -1,0 +1,2 @@
+name: muse-video-prompt-skill
+description: "Muse 内置视频提示词实战 skill：六段式提示词模板（时长画幅/人物/场景/节拍时间轴/镜头语言/声音/对白/限制清单），写提示词、生成视频、长片分段拼接、抽帧验证的完整闭环。用于做 AI 视频提示词、视频生成、分段拼长片、抽帧检查视频效果。Muse Video prompt engineering workflow: six-part prompt templates, generation, multi-segment stitching, frame verification."

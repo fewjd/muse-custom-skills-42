@@ -1,0 +1,29 @@
+name: history_manhua_episode
+title: History manhua episode
+description: Make a vertical 历史漫剧 episode with an approved script, locked face, 静态慢推 frames, 解说 narration, title and cover, for the next 历史人物 or a remake of one.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:204a9163-fe57-4606-aaad-e0bc23a27d05
+  - message:51eed0c5-c25d-4646-a56c-63f9c86220e6
+  - message:0817629e-e388-4677-a4f3-cd9a1f659da6
+  - message:b5510e16-8e65-4fcc-a27e-d7838b9fc5d3
+  - message:ab6009b2-6e88-49f2-ad39-a1ac39d2f67c
+  - message:932f6a73-3b72-4aff-bd62-ab4ac8cbb370
+  - message:042b8398-ce8b-4cdb-8364-d63b3eb6ed92
+  - message:78457330-a916-43c8-953c-64b98703479e
+  - message:c438233e-96eb-4f6a-951d-3cd54c875403
+  - message:80c31450-1f46-427d-97df-f9a7793ce188
+  - message:0bfa2ab2-848d-485b-aed5-0b2b63630376
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next history manhua episode within the window, the motion mode is named before rendering with static slow push as the default, no sticker float cut is presented as real motion, script and face proof are shown before the full render, no delivered cut is corrected for a drifting or idol young face, a cover seam, or a paid voice or key step the user had not agreed to, and any motion reversal is obeyed without asking which version was downloaded. No such episode in the window is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: 'Four history episodes ran from 2026-12-17 to 2026-12-18. The first worked with a script approval gate, then the motion question broke the series. Asked whether the figures could move, the assistant promised walking and turning and delivered whole body sticker float, which the user called out as sticker motion, then asked for true AI video and agreed to spend quota, hit the weekly video limit part way through, and reversed to static slow push. On that reversal the assistant asked which version had been downloaded and resent the sticker cut as the static one, so the user had to clarify three times. Later episodes skipped the gates as the series sped up, and a full cut was delivered with a young idol face that changed between shots and a seamed cover, which the user rejected before approving a mature locked face proof and ordering a full remake. The user also stopped the first episode to ask whether the skill was not all free, then asked what a key was, showing the free skill and paid voice pipeline need separating before the paid step. Skill search found story, storyboard and portrait prompt skills but none teaching this episode workflow, motion mode contract or face gate, and those files are user made and cannot be edited here.'
+  review_after: 2027-01-17T00:00:00+00:00
+  reviewed_at: 2026-12-18T00:00:00+00:00
+  run_id: sirun_20261218_history_manhua_episode

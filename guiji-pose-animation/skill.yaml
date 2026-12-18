@@ -1,0 +1,5 @@
+name: "guiji-pose-animation"
+title: "关键姿势逐张换帧动画"
+description: "Generate fixed-character 2D key-pose sheets with built-in image generation, then assemble frame-hold short animation locally with Python+FFmpeg (scripts/assemble_frames.py). Use for line-dog/sticker style shorts,表情包小剧场, pose-sheet animation where character consistency matters. Free-only: built-in image gen, no paid external ImageGen."
+category: "Work and knowledge"
+include_in_prompt: true

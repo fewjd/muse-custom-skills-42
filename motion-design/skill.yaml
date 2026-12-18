@@ -1,0 +1,5 @@
+name: "motion-design"
+title: "动态设计方法论"
+description: "Motion design principles for timing, easing, choreography and Disney animation principles adapted to UI/video. Use when animations or MV object dynamics feel stiff （生硬）, choosing easing/duration, choreographing entrances/transitions, or planning micro-interactions. Methodology only (LottieFiles, MIT); never connect/suggest the upstream Creator MCP."
+category: "Work and knowledge"
+include_in_prompt: true
