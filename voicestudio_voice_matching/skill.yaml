@@ -1,0 +1,24 @@
+name: voicestudio_voice_matching
+title: VoiceStudio voice matching
+description: Dub a short line with the local VoiceStudio service, matching a reference timbre with designed variants when direct cloning is unclear. Use when the user asks for VoiceStudio dubbing, a similar voice, or a voice matched to a recording.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:bb9761f9-3002-411d-9e95-b6acbcb316a4
+  - message:6cc25c0c-d153-4f9a-b361-ecdd5fd5685b
+  - message:a59084f1-1a89-4f02-99b8-4fa41d08895d
+  - message:492fa031-0c37-4168-834e-cc8a52397138
+  - ~/workspace/voicestudio/start_server.sh
+  - ~/workspace/custom-skills/large_local_installs/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In VoiceStudio dubbing episodes within the window, the health check and any restart happen before the first generation, every /generate call passes engine=omnivoice-gguf with no HTTP 500 from the uninstalled default engine, designed variants are offered instead of repeated direct clone attempts, delivered samples are intelligible with pitch near the reference, and no unsolicited follow up sample is sent while awaiting the user's pick. No such episode in the window is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: The user asked whether a dubbing skill had been installed for him (message:bb9761f9-3002-411d-9e95-b6acbcb316a4), sent a reference recording asking for three most similar timbres (message:6cc25c0c-d153-4f9a-b361-ecdd5fd5685b), confirmed the reference voice (message:a59084f1-1a89-4f02-99b8-4fa41d08895d) and told Muse to run it with the VoiceStudio skill (message:492fa031-0c37-4168-834e-cc8a52397138), yet skill and connector search found no VoiceStudio skill or connector doc. In the same window the local service had stopped twice and needed restarting, the default engine trap returns HTTP 500 unless engine=omnivoice-gguf is passed, and two direct clone attempts on the lightweight model leaked reference words or garbled diction while designed variants stayed intelligible. Unsolicited comparison and greeting samples then went unanswered. This skill preserves the health check and restart runbook from ~/workspace/voicestudio/start_server.sh, the engine requirement, the designed variant method and the no chasing rule. The rest of the window was healthy or out of scope for this loop. Cron runs all succeeded, the two managed learned skills large_local_installs and layered_papercut_mv are still inside their measurement windows, the repeated handoff suppression hypotheses are cadence policy rather than document fixes, and the delegated tool failures carry no recurring detail a document could fix.
+  review_after: 2027-01-11T11:12:14.595781+00:00
+  reviewed_at: 2026-12-12T11:12:14.595781+00:00
+  run_id: sirun_a9cbabbc83bb42a1a07541ca228ad9ec

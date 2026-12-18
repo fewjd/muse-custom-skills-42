@@ -1,0 +1,41 @@
+name: story_first_code_mv
+title: Story first code drawn MV
+description: Build a code drawn or pixel style music video as a complete little story or a faithful replica of a reference, with approved protagonists and stills, enumerated scenes and transitions, recognisable clean scenes, verified lyric timing and phone ready delivery. Use when the user shares a song or MV reference and wants this kind of MV made or remade.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:40884a81-4dcd-410e-887c-238961f836e0
+  - message:dd7a7616-e429-4f6a-b5f0-5fd9fec4aa1d
+  - message:038f11a5-fbc7-4ddc-9657-f6e5cc863b0e
+  - message:ce930e4b-4582-4663-b81b-14d724527ab6
+  - message:ca4b06bf-449b-4137-bb6d-1fc2ecf4d531
+  - message:c92c9163-951e-4de0-a5e2-a4494022d09a
+  - message:08868c95-4197-4d4f-9266-de686d01fb72
+  - message:fbb0a49e-ee77-4cfb-9568-db360c6d31e6
+  - message:a1cc0482-c838-4dfd-aa52-940ec56736ce
+  - message:31beb6bb-675a-4b8a-8c12-6a4deeda6956
+  - message:75cc31e9-d00e-4fdb-b284-9030b2e394ca
+  - message:7ba4b99d-cf9b-44b8-b367-b14eaea62712
+  - message:4dab7d07-b3b5-4c00-bbc0-2314edd0c069
+  - message:c6d499c6-a661-47e4-857e-933aeb440636
+  - message:72014db6-2ca0-4fb4-9826-0fb6eecfefba
+  - message:9b3af77e-0762-41ef-b798-09b3af77e4e0
+  - message:59467115-4f19-44c6-8af5-f81a6946a33b
+  - message:9f989db6-326e-4e2c-84bc-ccd6093096ae
+  - message:e859ac1b-065d-4a94-a56f-9b85381379f1
+  - message:4b723c44-b341-4cf3-81bb-c3e415c6889f
+  - message:64d787b6-3fe8-4131-82bf-3cb2fb0c6e13
+  - message:2c00510a-abc7-4822-b644-d91436878eac
+  - message:47f0252f-2910-4ffb-bcf5-43f20e3ef15e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next code drawn or pixel MV episode within the window, song understanding and storyboard, protagonists and stills or a chorus sample are shown for approval before a full render, no delivered still or cut is corrected for random dot scatter or unrecognisable objects, lyric timing is verified in the second half as well as the opening, and the first delivered video plays on the phone and imports into the named editor without a re-encode round. In a replica episode the scene count and per scene transitions are enumerated before rendering, a subset is labelled as a sample of that total, and no delivered cut is corrected for a drifting protagonist, a pointing or round faced crowd, a split body seam, a pasted on character, or transitions that do not match the reference. No such episode in the window is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: Across several MVs on 2026-12-15 the user repeatedly corrected the same failure modes. Decoration dissolved into random dots and objects did not read as what they were, lyrics drifted late in the second half, walking and motion looked stiff, and delivered video repeatedly failed to load, looked blurry or would not import into the editor at the requested frame rate. The user also set the working order explicitly, story first rather than illustrating lyric actions, with story pictures shown before rendering. The existing pixel and code driven MV skills cover drawing technique and pipeline but teach lyric by lyric mapping and dithered dot decoration and give no approval gates, recognisability check, whole song timing verification or delivery encoding contract, and they are user made files this job cannot edit. This managed skill adds that missing workflow and quality gate layer and states where it takes precedence. On 2026-12-16 three replica MVs in one day showed the missing replica mode. The user repeatedly asked for the reference story, effects, props and transitions to be matched exactly, corrected an 8 still sample against a 38 scene reference, and caught a drifting protagonist, a crowd pointing at nobody with round faces, characters that did not move, a split body seam, and a character pasted onto a plane, train and desk. The skill now enumerates scenes and transitions before rendering, labels subsets as samples, locks one protagonist sprite across scenes, and checks crowd, placement and whole body motion in stills.
+  review_after: "2027-01-16T00:00:00+00:00"
+  reviewed_at: "2026-12-17T00:00:00+00:00"
+  run_id: sirun_20261216_story_first_code_mv

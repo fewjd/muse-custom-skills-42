@@ -1,0 +1,5 @@
+name: "tilt_shift_video"
+title: "Tilt-Shift Video (/tilt-shift)"
+description: "Buat video efek tilt-shift miniature fotorealistik vertikal: kampung, kota, pasar, atau pelabuhan dari sudut tinggi dibuat terlihat seperti maket mainan dengan satu pita tajam tipis mengikuti subjek utama, blur bergradasi halus ke atas-bawah, saturasi naik seperti cat maket, push-in pelan, dan gambar perbandingan asli vs tilt-shift sebagai bukti QC. Termasuk mode shift untuk koreksi perspektif arsitektur. Lima gerbang, berhenti di approval kreator sebelum posting."
+category: "Video"
+include_in_prompt: true

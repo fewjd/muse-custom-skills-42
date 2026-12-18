@@ -1,0 +1,5 @@
+name: "video_presenter_replacement"
+title: "Video Presenter Replacement (Ganti Presenter Video)"
+description: "Edit an existing video the user uploads: keep its original content footage, replace the on-camera presenter with the user's 3D animated Jangkar mascot acting as a streamer in his room speaking to camera, replace the audio with an Indonesian dub (the user's own recording or built-in TTS), burn in Indonesian subtitles, and verify frame by frame that no trace of the original presenter remains. Started when the user uploads a video and asks to replace its presenter, or with the command /gantipresenter. This is NOT the /motion workflow."
+category: "Work and knowledge"
+include_in_prompt: true

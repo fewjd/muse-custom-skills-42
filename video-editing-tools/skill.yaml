@@ -1,0 +1,5 @@
+name: "video-editing-tools"
+title: "视频剪辑工具三件套 auto-editor/MoviePy/Openverse"
+description: "Local free video editing tools: auto-editor 31.12.0 (auto-cut silence, ~/.venv-auto-editor), MoviePy 2.2.1 (code editing/compositing, ~/.venv-moviepy), Openverse no-key free image/audio search (scripts/openverse_search.py, check each item license, cc0/pdm safest for DANSE commercial use). Use when user asks to cut silent parts, script-edit/composite video with MoviePy, or find free stock images/music. Free-only: no accounts, no API keys, no paid calls."
+category: "Work and knowledge"
+include_in_prompt: true
