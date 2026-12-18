@@ -1,0 +1,5 @@
+name: "pixel-art-mv"
+title: "像素风 MV"
+description: "Build a pixel-art music video entirely in code: integer-scaled pixel canvas, dithered gradients, lyric-driven storyboarding, 16 pixel transitions. Use when the user shares a pixel-art MV reference or asks for a pixel-style MV (像素风), e.g. the 许愿池已打烊 《发如雪》 style."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "ref-to-pptx"
+title: "Ref-to-PPTX 参考稿做可编辑PPT"
+description: "Create or revise editable PowerPoint presentations from a slide screenshot, PDF, PPTX, or a brief: learn the reference layout, HTML preview first, export editable PPTX via PPT Master 6.9.0, verify slides. Local free install at ~/workspace/custom-skills/ref-to-pptx (MIT, forguse/ref-to-pptx-skill commit 490a155); use .venv/bin/python and PLAYWRIGHT_BROWSERS_PATH=$PWD/.playwright-browsers (reuses local Chrome, no extra Chromium download). Use when user wants a PPT/PPTX made like a reference. Free-only: no paid services, check font licenses before commercial use."
+category: "Work and knowledge"
+include_in_prompt: true

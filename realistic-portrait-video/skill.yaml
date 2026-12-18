@@ -1,0 +1,5 @@
+name: "realistic-portrait-video"
+title: "逼真人物视频提示词"
+description: "Write Chinese prompts for realistic human AI video without face swapping: face from the reference image, text only directs motion; multi-shot short films in one generation to avoid cross-shot breaks. Use when the user wants a realistic person video from a photo, complains about face changing / waxy skin / mechanical blinking, or wants a multi-shot narrative short. Borrow methodology only; never run paid Seedance/即梦 CLI calls without explicit user confirmation and a quote."
+category: "Work and knowledge"
+include_in_prompt: true

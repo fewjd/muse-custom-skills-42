@@ -1,0 +1,5 @@
+name: "openmontage"
+title: "OpenMontage 免费零密钥视频流水线"
+description: "Local OpenMontage (calesthio/OpenMontage, AGPL-3.0) zero-key video pipeline at ~/workspace/openmontage: Remotion composition, Piper offline TTS, FFmpeg, free/archival footage paths, captions. Use when user asks for OpenMontage or a one-sentence-to-short-video pipeline. Free-only: budget cap $0, no API keys, never run paid providers or npx hyperframes auto-update without explicit user confirmation and quote."
+category: "Work and knowledge"
+include_in_prompt: true
